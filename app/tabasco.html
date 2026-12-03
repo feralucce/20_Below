@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tabasco - 20 Below</title>
+<link rel="icon" type="image/x-icon" href="../docs/assets/brand/favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="../docs/assets/brand/favicon-32.png" />
+<meta name="theme-color" content="#0a1720" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Tabasco" />
+<link rel="stylesheet" href="style.css" />
+<style>
+  /* style.css makes body a column flex container, and an auto side margin
+     on a flex item stops it stretching - so the wrapper needs a width. */
+  body { margin: 0; padding: 0 1rem 2rem; }
+  .wrap { max-width: 1700px; width: 100%; margin: 0 auto; box-sizing: border-box; }
+
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    padding: 1rem 0 0.9rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .bar h1 { font-size: 1.35rem; margin: 0; }
+  .bar .who { opacity: 0.68; font-size: 0.88rem; }
+  .bar .spacer { flex: 1 1 auto; }
+  .bar a, .bar button {
+    font: inherit;
+    font-size: 0.85rem;
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 4px;
+    padding: 0.25rem 0.7rem;
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+  }
+  .bar a:hover, .bar button:hover { border-color: currentColor; }
+  .saved { font-size: 0.8rem; opacity: 0.6; min-height: 1.2em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <h1>Tabasco</h1>
+    <span class="who">NPC &middot; play sheet</span>
+    <span class="spacer"></span>
+    <span class="saved" id="saved"></span>
+    <button type="button" id="reset">Reset to the filed build</button>
+    <a href="../home.html">20 Below</a>
+  </div>
+  <div id="root">Loading the sheet...</div>
+</div>
+
+<script type="application/json" id="filed-build">
+{"name":"Tabasco","concept":"A big calico cat in a rag cloak who hears what you're thinking and is somewhere else before you've finished.","nature":{"picked":null,"custom":{"label":"Aloof","drive":"She helps because she decided to, never because somebody asked.","trigger":"Take a Fate Token when she walks away from a plan, a plea or a person halfway through because she is done with it, and staying would have helped."}},"attributes":{"Earth":2,"Air":7,"Fire":4,"Water":5,"Moira":7},"subStats":{"Soak":1,"Potence":1,"Initiative":3,"Psyche":4,"Ferocity":1,"Presence":3,"Stamina":2,"Health":3,"Atropos":4,"Klotho":3},"descriptors":{"Soak":["Thick-Furred"],"Potence":["Wiry"],"Initiative":["Alert","Twitch-Quick","Instinctive"],"Psyche":["Unflappable","Self-Possessed","Serene","Unreadable"],"Ferocity":["Claws-First"],"Presence":["Regal","Unforgettable","Imperious"],"Stamina":["Patient","Unhurried"],"Health":["Hale","Nine-Lived","Resilient"],"Atropos":["Uncanny","Overlooked","Unreachable","Ghostly"],"Klotho":["Lucky","Charmed","Deep-Welled"]},"skills":{"Academics":0,"Acrobatics":3,"Animal Handling":0,"Appraisal":0,"Archery":0,"Athletics":0,"Barter":0,"Bribery":0,"Bureaucracy":0,"Charm":0,"Combat Driving/Piloting":0,"Composition":0,"Computer Use":0,"Concealment":0,"Contortion":1,"Cooking":0,"Covert Signals":0,"Crafting":0,"Cryptography":0,"Deception":0,"Demolitions":0,"Disguise":0,"Divination":0,"Driving":0,"Electronics":0,"Engineering":0,"Escapology":0,"Etiquette":0,"Farming":0,"Finance":0,"Firearms":0,"First Aid":0,"Fishing":0,"Forgery":0,"Gaming":0,"Hacking":0,"Holistic Medicine":0,"Hunting":0,"Insight":3,"Interrogation":0,"Intimidation":0,"Intrigue":0,"Invention":0,"Investigation":0,"Law":0,"Leadership":0,"Linguistics":0,"Mechanics":0,"Medicine":0,"Melee Weapons":0,"Navigation":0,"Networking":0,"Occult":0,"Perception":3,"Performance":0,"Persuasion":0,"Piloting":0,"Politics":0,"Psychology":0,"Public Speaking":0,"Religion":0,"Research":0,"Ridicule":0,"Science":0,"Security":0,"Seduction":0,"Shadowing":2,"Sleight of Hand":0,"Smuggling":0,"Stealth":4,"Streetwise":0,"Surveillance":0,"Survival":0,"Swimming":0,"Systems Operation":0,"Thrown Weapons":0,"Tracking":0},"boons":[{"name":"Alertness","points":3,"tier":"Lesser","source":"pool","notes":[]},{"name":"Compact Frame","points":3,"tier":"Lesser","source":"pool","notes":[]},{"name":"Animal Rapport","points":1,"tier":"Trivial","source":"pool","notes":[]},{"name":"Distinctive Features","points":1,"tier":"Trivial","source":"pool","notes":["Tail"]},{"name":"Light Sleeper","points":1,"tier":"Trivial","source":"pool","notes":[]},{"name":"Innate Compass","points":1,"tier":"Trivial","source":"pool","notes":[]}],"resources":{"Base":0,"Black Market Access":0,"Contacts":1,"Corporate Backing":0,"Debts Owed":0,"Fame":0,"Followers":0,"Fringe Benefit":0,"Guild Standing":0,"Informant Network":2,"Legal Counsel":0,"Media Contact":0,"Medical Access":0,"Occult Library":0,"Safehouse Network":0,"Sanctuary Standing":0,"Signature Possession":0,"Spiritual Standing":0,"System Access":0,"Territory":3,"Underworld Reputation":0,"Vehicle":0,"Wealth":0},"resourcePenalties":{"Base":0,"Black Market Access":0,"Contacts":0,"Corporate Backing":0,"Debts Owed":0,"Fame":0,"Followers":0,"Fringe Benefit":0,"Guild Standing":0,"Informant Network":0,"Legal Counsel":0,"Media Contact":0,"Medical Access":0,"Occult Library":0,"Safehouse Network":0,"Sanctuary Standing":0,"Signature Possession":0,"Spiritual Standing":0,"System Access":0,"Territory":0,"Underworld Reputation":0,"Vehicle":0,"Wealth":0},"resourceZeroed":{"Base":false,"Black Market Access":false,"Contacts":false,"Corporate Backing":false,"Debts Owed":false,"Fame":false,"Followers":false,"Fringe Benefit":false,"Guild Standing":false,"Informant Network":false,"Legal Counsel":false,"Media Contact":false,"Medical Access":false,"Occult Library":false,"Safehouse Network":false,"Sanctuary Standing":false,"Signature Possession":false,"Spiritual Standing":false,"System Access":false,"Territory":false,"Underworld Reputation":false,"Vehicle":false,"Wealth":false},"gifts":[{"name":"Alternate Form","level":0,"adders":[],"limiters":[]},{"name":"Animal Friendship","level":0,"adders":[],"limiters":[],"notes":[]},{"name":"Battle Sense","level":0,"adders":[],"limiters":[]},{"name":"Berserker","level":0,"adders":[],"limiters":[]},{"name":"Clairvoyance","level":0,"adders":[],"limiters":[]},{"name":"Claws / Fangs","level":0,"adders":[],"limiters":[]},{"name":"Conjured Armory","level":0,"adders":[],"limiters":[],"notes":[]},{"name":"Copycat","level":0,"adders":[],"limiters":[]},{"name":"Cybernetics","level":0,"adders":[],"limiters":[]},{"name":"Deadzone","level":0,"adders":[],"limiters":[]},{"name":"Domination","level":0,"adders":[],"limiters":[]},{"name":"Drone Swarm","level":0,"adders":[],"limiters":[]},{"name":"Duplication","level":0,"adders":[],"limiters":[]},{"name":"Elemental Aura","level":0,"adders":[],"limiters":[]},{"name":"Elemental Manipulation","level":0,"adders":[],"limiters":[]},{"name":"Enhanced Speed","level":0,"adders":[],"limiters":[]},{"name":"Enthrall","level":0,"adders":[],"limiters":[]},{"name":"Flight","level":0,"adders":[],"limiters":[]},{"name":"Forcefield","level":0,"adders":[],"limiters":[]},{"name":"Gadgeteer","level":0,"adders":[],"limiters":[]},{"name":"Grace Period","level":0,"adders":[],"limiters":[]},{"name":"Healing","level":0,"adders":[],"limiters":[]},{"name":"Heightened Senses","level":0,"adders":[],"limiters":[]},{"name":"Immovable","level":0,"adders":[],"limiters":[]},{"name":"Insubstantiality","level":0,"adders":[],"limiters":[]},{"name":"Invisibility","level":0,"adders":[],"limiters":[]},{"name":"Jumping","level":0,"adders":[],"limiters":[]},{"name":"Marked for the Hunt","level":0,"adders":[],"limiters":[]},{"name":"Martial Artist","level":0,"adders":[],"limiters":[]},{"name":"Memory Manipulation","level":0,"adders":[],"limiters":[]},{"name":"Necromancy","level":0,"adders":[],"limiters":[]},{"name":"Onslaught","level":0,"adders":[],"limiters":[],"notes":[]},{"name":"Peripheral","level":0,"adders":[],"limiters":[]},{"name":"Possession","level":0,"adders":[],"limiters":[]},{"name":"Precognition","level":0,"adders":[],"limiters":[]},{"name":"Protocol","level":0,"adders":[],"limiters":[]},{"name":"Psychokinesis / Telekinesis","level":0,"adders":[],"limiters":[]},{"name":"Psychometry","level":0,"adders":[],"limiters":[]},{"name":"Regeneration","level":0,"adders":[],"limiters":[]},{"name":"Salvo","level":0,"adders":[],"limiters":[]},{"name":"Shapeshift","level":0,"adders":[],"limiters":[]},{"name":"Signature Move","level":0,"adders":[],"limiters":[]},{"name":"Size Change","level":0,"adders":[],"limiters":[]},{"name":"Super-Strength","level":0,"adders":[],"limiters":[]},{"name":"Swarm","level":0,"adders":[],"limiters":[]},{"name":"Technokinesis","level":0,"adders":[],"limiters":[]},{"name":"Telepathy/Empathy","level":5,"adders":["Shared Senses"],"limiters":[]},{"name":"Teleport / Dimensional Portal","level":3,"adders":["Anchor Mark"],"limiters":["Echo Behind","Nothing Heavy"]},{"name":"Threadspace","level":3,"adders":["Swallowing Fold","Quartermaster"],"limiters":["Chosen Threshold"],"notes":["Her cloak"]},{"name":"Transmutation","level":0,"adders":[],"limiters":[]},{"name":"Unburdened","level":0,"adders":[],"limiters":[]},{"name":"Undying Vigor","level":0,"adders":[],"limiters":[]},{"name":"Oathbinder","level":0,"adders":[],"limiters":[]}],"flaws":[{"name":"Amnesia","level":0},{"name":"Antagonist","level":0},{"name":"Anxiety","level":0},{"name":"Berserk","level":0},{"name":"Code of Conduct","level":0},{"name":"Dependent","level":0},{"name":"Destitute","level":0},{"name":"Directionless","level":0},{"name":"Fragile","level":0},{"name":"Gun-Shy","level":0},{"name":"Illiterate","level":4},{"name":"Impaired Senses","level":0},{"name":"Incantations","level":0},{"name":"Item of Power","level":2,"notes":["Her cloak (Threadspace)"]},{"name":"Lame","level":0},{"name":"Notable Appearance","level":0,"notes":[]},{"name":"Notoriety","level":0},{"name":"Overconfident","level":0},{"name":"Pariah","level":0},{"name":"Reliance","level":0},{"name":"Ritual Required","level":0},{"name":"Secret","level":0,"notes":[]},{"name":"Shaken Confidence","level":0},{"name":"Short Fuse","level":0},{"name":"Soft-Hearted","level":0},{"name":"Speech Impediment","level":5,"notes":["A cat - speaks only by telepathy"]}],"gearPurchases":[],"creationWealthLoss":0,"everymanGearPackages":{},"flavorItems":["Rag cloak, fastened at the throat (her Threadspace)"],"discretionaryExtra":{"Resources":0,"Skills":0,"Fate Tokens":0,"Boons":0,"Attributes":0},"discretionaryCap":null,"discretionaryPurchases":{"Attributes":{},"Skills":{},"Resources":{},"Gifts":{},"GiftAdders":{}},"finishingNotes":"NPC. Built past the creation budget on purpose: her Gifts come to 39 points against a player's 21.\n\nITEM OF POWER 2. Her Threadspace lives in the cloak. It is a real, ordinary piece of cloth, and anyone who gets it off her shuts her out of the Threadspace and everything she keeps in it until she has it back. Telepathy and Teleport are hers and do not depend on it.\n\nSPEECH IMPEDIMENT 5. She is a cat. She cannot speak aloud at all; everything she says, she says mind to mind.\n\nILLITERATE 4. She cannot read or write. She gets the meaning of a page by reading the mind of whoever wrote it or whoever is reading it.\n\nEVERYMAN SKILLS. The sheet puts every character's Everyman Skills at Trained. Ignore Driving, Cooking, Computer Use and Bureaucracy for her.\n\nTELEPORT 3. Nothing Heavy: she takes only what she wears and one thing in her mouth. The cloak is worn, so it always comes with her. Echo Behind: every blink leaves a trace at both ends.","age":"","height":"Large cat","appearance":"A large, long-haired calico tabby, very fluffy, with big tufted ears and a huge bushy dark tail. Brown tabby face with dark stripes on the forehead, a white muzzle and chin, a big white bib, a pink nose and pale green-gold eyes. The body is patched ginger, black and brown tabby, and all four paws are white mittens.\n\nShe wears a rag cloak fastened at the throat, lying over both shoulders, the hood usually up. It is the only door into her Threadspace, and nobody else can open it.","backstory":"","xpEarned":0,"advancementPurchases":{"Attributes":{},"Skills":{},"Resources":{},"Gifts":{},"Ki":0},"scars":[],"currentHealth":8,"currentPoise":8,"currentSanity":9,"currentKi":15,"currentFateTokens":1,"migrationNotices":[],"exhausted":0,"fateSpentThisScene":0,"extraDescriptors":{},"skillLadder":2}
+</script>
+<!-- module-stamps: generated by tools/stamp-app-modules.py, do not edit -->
+<script type="importmap">
+{
+ "imports": {
+  "./bug-report.js": "./bug-report.js?v=c866c40552",
+  "./combat/encounter.js": "./combat/encounter.js?v=45bbf46ac5",
+  "./combat/library.js": "./combat/library.js?v=104fee9130",
+  "./combat/model.js": "./combat/model.js?v=f2fb558219",
+  "./describe-spec.js": "./describe-spec.js?v=76314f119c",
+  "./desktop-storage.js": "./desktop-storage.js?v=4708e7238c",
+  "./export/toJson.js": "./export/toJson.js?v=b75d7e429d",
+  "./file-actions.js": "./file-actions.js?v=f1c5124c38",
+  "./file.js": "./file.js?v=96a7618ac6",
+  "./main.js": "./main.js?v=e9bd746383",
+  "./media.js": "./media.js?v=fb060e595c",
+  "./parse/attributes.js": "./parse/attributes.js?v=fee50b0e63",
+  "./parse/boons.js": "./parse/boons.js?v=af6554631f",
+  "./parse/costs.js": "./parse/costs.js?v=24f2a96c25",
+  "./parse/creatures.js": "./parse/creatures.js?v=cb4d36b981",
+  "./parse/descriptors.js": "./parse/descriptors.js?v=99ca06a59e",
+  "./parse/difficulty.js": "./parse/difficulty.js?v=7f08cfa931",
+  "./parse/flaws.js": "./parse/flaws.js?v=0452c4104a",
+  "./parse/gifts.js": "./parse/gifts.js?v=3f346d86fb",
+  "./parse/markdown.js": "./parse/markdown.js?v=04ac2af5e4",
+  "./parse/nature.js": "./parse/nature.js?v=b317a186c2",
+  "./parse/resources.js": "./parse/resources.js?v=c042c22d3a",
+  "./parse/skills.js": "./parse/skills.js?v=01d2471a98",
+  "./parse/weapons.js": "./parse/weapons.js?v=5fa46f6ce7",
+  "./roller/core.js": "./roller/core.js?v=83f87fd090",
+  "./roller/damage.js": "./roller/damage.js?v=5ad5b6f00b",
+  "./roller/giftCheck.js": "./roller/giftCheck.js?v=e8d50c3533",
+  "./roller/resourceCheck.js": "./roller/resourceCheck.js?v=9ee4ed8dc3",
+  "./roller/wealthCheck.js": "./roller/wealthCheck.js?v=c5927521a6",
+  "./rules-data.js": "./rules-data.js?v=b7cc5907a7",
+  "./sheet/paged-sheet.js": "./sheet/paged-sheet.js?v=11117fe5ca",
+  "./sheet/panels.js": "./sheet/panels.js?v=bd3748612e",
+  "./sheet/sheet-model.js": "./sheet/sheet-model.js?v=434381439f",
+  "./sheet/web-sheet.js": "./sheet/web-sheet.js?v=a9efa36156",
+  "./signup.js": "./signup.js?v=9c6a29a3c8",
+  "./state.js": "./state.js?v=b974a9a678",
+  "./steps/00-bonus.js": "./steps/00-bonus.js?v=557febbc41",
+  "./steps/01-identity.js": "./steps/01-identity.js?v=21ddf03a4a",
+  "./steps/02-nature.js": "./steps/02-nature.js?v=d123a87609",
+  "./steps/03-attributes.js": "./steps/03-attributes.js?v=1de3e937d0",
+  "./steps/04-substats.js": "./steps/04-substats.js?v=ac776c95fc",
+  "./steps/05-descriptors.js": "./steps/05-descriptors.js?v=1cacc845f8",
+  "./steps/06-skills.js": "./steps/06-skills.js?v=32f062c29c",
+  "./steps/07-boons.js": "./steps/07-boons.js?v=be171d91fa",
+  "./steps/08-resources.js": "./steps/08-resources.js?v=20a0670a32",
+  "./steps/09-gifts.js": "./steps/09-gifts.js?v=f2e53d2e06",
+  "./steps/10-gift-menus.js": "./steps/10-gift-menus.js?v=a93a4e2134",
+  "./steps/11-flaws.js": "./steps/11-flaws.js?v=02edca9c8a",
+  "./steps/12-discretionary.js": "./steps/12-discretionary.js?v=5159772fe1",
+  "./steps/12a-equipment.js": "./steps/12a-equipment.js?v=34f6edaae6",
+  "./steps/13-sheet.js": "./steps/13-sheet.js?v=a700f172da",
+  "./steps/add-item.js": "./steps/add-item.js?v=3250ffab2e",
+  "./steps/custom-gear.js": "./steps/custom-gear.js?v=f26b7e0d98",
+  "./steps/everyman-gear.js": "./steps/everyman-gear.js?v=1dc0eae918",
+  "./steps/gear-shop.js": "./steps/gear-shop.js?v=c45c2a4515",
+  "./steps/portrait-field.js": "./steps/portrait-field.js?v=15012a2659",
+  "./steps/roller-panel.js": "./steps/roller-panel.js?v=988022aa50",
+  "./steps/tab-advancement.js": "./steps/tab-advancement.js?v=8897edb01d",
+  "./steps/tab-scars.js": "./steps/tab-scars.js?v=bacc606209",
+  "./sw.js": "./sw.js?v=67556fbe92",
+  "./ui.js": "./ui.js?v=e8a17a0f32",
+  "./update-gate.js": "./update-gate.js?v=be5bcac090",
+  "./web-storage.js": "./web-storage.js?v=386dcc6f6f"
+ }
+}
+</script>
+<!-- /module-stamps -->
+<script type="module">
+// Tabasco's own page (an NPC). Her build is baked into the JSON island above - there is
+// no picker, no import and nothing to fetch, because this page is only ever
+// her and it should keep working with no network behind it.
+//
+// What the GM changes at the table (Health, Ki, Fate, scars, notes) is kept in
+// this browser under one key of its own, separate from the Character
+// Creator's working draft, so opening the Creator never overwrites her
+// sheet and editing her sheet never overwrites a draft in progress.
+// Reset throws the local copy away and reloads the filed build.
+import { loadRulesData } from './rules-data.js';
+import { createInitialState, mergeCharacterState } from './state.js';
+import sheetStep from './steps/13-sheet.js';
+
+const KEY = '20below-character-tabasco';
+const FILED = JSON.parse(document.getElementById('filed-build').textContent);
+
+const root = document.getElementById('root');
+const savedNote = document.getElementById('saved');
+
+function readLocal() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (err) {
+    return null;
+  }
+}
+
+function writeLocal(state) {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(state));
+    savedNote.textContent = 'Saved in this browser';
+  } catch (err) {
+    // Private window, blocked site data, full quota: the sheet still works
+    // for this sitting, it just will not survive a reload.
+    savedNote.textContent = 'Not saving - this browser is blocking storage';
+  }
+}
+
+async function main() {
+  let data;
+  try {
+    data = await loadRulesData();
+  } catch (err) {
+    console.error(err);
+    root.textContent = 'Could not load the rules data. Reload the page to try again.';
+    return;
+  }
+
+  let state = createInitialState(data);
+  const local = readLocal();
+  if (local) {
+    state = mergeCharacterState(data, local);
+    savedNote.textContent = 'Picking up where you left off';
+  } else {
+    state = mergeCharacterState(data, FILED);
+  }
+
+  root.innerHTML = '';
+  await sheetStep.render(root, { state, data, persist: () => writeLocal(state) });
+}
+
+document.getElementById('reset').addEventListener('click', () => {
+  if (!confirm('Throw away the changes saved in this browser and reload Tabasco’s filed build?')) return;
+  try {
+    localStorage.removeItem(KEY);
+  } catch (err) {
+    /* nothing kept, nothing to clear */
+  }
+  location.reload();
+});
+
+main();
+</script>
+</body>
+</html>
