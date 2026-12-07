@@ -35,7 +35,11 @@ after changing a chapter, and don't edit it.
 
     python tools/combine-book.py                  build the combined document
     python tools/combine-book.py pdf EXPORT.pdf   add the cover and chapter
-                                                  bookmarks to the Brewery's export
+                                                  bookmarks to the Brewery's export;
+                                                  also writes the lighter web copy
+                                                  to docs/assets/downloads
+    python tools/combine-book.py web [OUT.pdf]    remake only the web copy from the
+                                                  finished playtest PDF
     python tools/combine-book.py contents EXPORT.pdf
                                                   write each chapter's printed page
                                                   number into the contents page, then
@@ -404,17 +408,77 @@ def finish(export):
     shutil.copy2(FINAL, deliver)
     print("copied to %s" % deliver)
     # And the website's copy, so the download can't fall behind the book.
-    # It goes live when it's committed and pushed, not before.
+    # It goes live when it's committed and pushed, not before. The full file
+    # carries the art at print resolution (135 MB in December 2026), over
+    # GitHub's 100 MB limit, so the site gets a lighter copy made from it.
     site = os.path.join(ROOT, "docs", "assets", "downloads", "20Below-Players-Guide-Playtest.pdf")
-    shutil.copy2(FINAL, site)
-    print("copied to %s (commit and push to publish)" % site)
+    web_copy(FINAL, site)
+    print("web copy at %s, %.1f MB (commit and push to publish)" % (site, os.path.getsize(site) / 2**20))
+    if os.path.getsize(site) > 95 * 2**20:
+        print("WARNING: the web copy is too big for GitHub; lower WEB_MAX_PX or WEB_QUALITY")
     if missing:
         print("no page found for: " + ", ".join(missing) + " (no bookmark added)")
+
+
+# The website copy: every picture over WEB_MIN_PX on its long side is re-saved
+# as JPEG at WEB_QUALITY, its long side capped at WEB_MAX_PX (about 150 dpi for
+# a half-page picture: sharp on screen, fine for home printing). Each picture
+# is swapped in place, so text, fonts, sheets and bookmarks don't change.
+# Don't use pymupdf's rewrite_images for this: it loses the reference sheets'
+# pattern resources.
+WEB_MAX_PX = 1200
+WEB_QUALITY = 80
+WEB_MIN_PX = 300
+
+
+def web_copy(src, out):
+    import pymupdf
+    from PIL import Image
+
+    d = pymupdf.open(src)
+    seen = set()
+    for page in d:
+        for info in page.get_images(full=True):
+            xref, smask, w, h = info[0], info[1], info[2], info[3]
+            if xref in seen or max(w, h) < WEB_MIN_PX:
+                seen.add(xref)
+                continue
+            seen.add(xref)
+            pix = pymupdf.Pixmap(d, xref)
+            if pix.n - pix.alpha > 3:
+                pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
+            if pix.alpha:
+                pix = pymupdf.Pixmap(pix, 0)
+            im = Image.frombytes("RGB" if pix.n == 3 else "L", (pix.width, pix.height), pix.samples)
+            r = min(1.0, WEB_MAX_PX / max(im.size))
+            im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
+            buf = io.BytesIO()
+            im.save(buf, "JPEG", quality=WEB_QUALITY, optimize=True)
+            page.replace_image(xref, stream=buf.getvalue())
+            if smask:
+                # replace_image drops the mask; give it back, shrunk to match
+                m = pymupdf.Pixmap(d, smask)
+                mi = Image.frombytes("L", (m.width, m.height), m.samples).resize(im.size, Image.LANCZOS)
+                nm = d.get_new_xref()
+                d.update_object(nm, "<<>>")
+                d.update_stream(nm, mi.tobytes(), new=True)
+                for k, v in (("Type", "/XObject"), ("Subtype", "/Image"), ("Width", str(mi.width)),
+                             ("Height", str(mi.height)), ("ColorSpace", "/DeviceGray"),
+                             ("BitsPerComponent", "8")):
+                    d.xref_set_key(nm, k, v)
+                d.xref_set_key(xref, "SMask", "%d 0 R" % nm)
+    d.save(out, garbage=1, deflate=True)
+    d.close()
 
 
 if __name__ == "__main__":
     if len(sys.argv) > 2 and sys.argv[1] == "pdf":
         finish(sys.argv[2])
+    elif len(sys.argv) > 1 and sys.argv[1] == "web":
+        out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(
+            ROOT, "docs", "assets", "downloads", "20Below-Players-Guide-Playtest.pdf")
+        web_copy(FINAL, out)
+        print("web copy at %s, %.1f MB" % (out, os.path.getsize(out) / 2**20))
     elif len(sys.argv) > 2 and sys.argv[1] == "contents":
         contents(sys.argv[2])
     else:
