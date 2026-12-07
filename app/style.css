@@ -2069,6 +2069,38 @@ textarea.sf-edit {
   flex-direction: column;
   align-items: stretch;
 }
+/* Click the portrait to see the whole picture. */
+.portrait-open {
+  padding: 0;
+  border: none;
+  background: none;
+  border-radius: 50%;
+  cursor: zoom-in;
+  flex: none;
+}
+.portrait-open:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.portrait-view {
+  padding: 0;
+  border: 2px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel);
+  max-width: 94vw;
+  max-height: 94vh;
+  overflow: hidden;
+  cursor: zoom-out;
+}
+.portrait-view::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+}
+.portrait-view img {
+  display: block;
+  max-width: 94vw;
+  max-height: 94vh;
+  object-fit: contain;
+}
 /* The sheet's heading with the portrait at its right. Stacks on a phone. */
 .sheet-heading {
   display: flex;

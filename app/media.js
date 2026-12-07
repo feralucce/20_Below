@@ -218,5 +218,18 @@ export async function portraitFromFile(file) {
   const ctx = canvas.getContext('2d');
   ctx.imageSmoothingQuality = 'high';
   ctx.drawImage(img, (w - side) / 2, (h - side) / 2, side, side, 0, 0, edge, edge);
-  return canvas.toDataURL('image/webp', 0.85);
+  const portrait = canvas.toDataURL('image/webp', 0.85);
+
+  // The whole picture as well, uncropped, for the full-size view.
+  const r = Math.min(1, PORTRAIT_FULL_EDGE / Math.max(w, h));
+  const full = document.createElement('canvas');
+  full.width = Math.round(w * r);
+  full.height = Math.round(h * r);
+  const fctx = full.getContext('2d');
+  fctx.imageSmoothingQuality = 'high';
+  fctx.drawImage(img, 0, 0, full.width, full.height);
+  return { portrait, full: full.toDataURL('image/webp', 0.82) };
 }
+
+// The long side of the uncropped picture kept beside the portrait.
+export const PORTRAIT_FULL_EDGE = 1200;
