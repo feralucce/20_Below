@@ -1,6 +1,6 @@
 [package]
 name = "combat-tracker"
-version = "0.3.9"
+version = "0.3.10"
 description = "20 Below Combat Tracker desktop app"
 authors = ["Feralucce Savage"]
 license = "UNLICENSED"
