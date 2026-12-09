@@ -98,7 +98,9 @@ Don’t agonize over assigning a difficulty. Pick the number that describes what
 
 Most of the time, there is a level playing field. However, sometimes the balance of events leans to one sire or another. 20 Below uses a single mechanic for that in all situations - Advantage and Disadvantage.
 
-Where most TTRPG systems simulate advantageous or detrimental circumstances by adding or subtracting from your difficulty or your roll, 20 Below simplifies this with Advantage and Disadvantage. When an event, gift, ally, environmental effect, etc. would benefit you, you roll at Advantage. If anything would impede you, you roll at Disadvantage.
+Where most TTRPG systems simulate advantageous or detrimental circumstances by adding or subtracting from your difficulty or your roll, 20 Below simplifies this with Advantage and Disadvantage.
+
+When an event, gift, ally, environmental effect, etc. would benefit you, you roll at Advantage. If anything would impede you, you roll at Disadvantage.
 
 Advantage and Disadvantage are binary. That is to say: You either have it or you don’t - they don’t stack. They also cancel each other out on a one for one basis.
 
@@ -299,7 +301,9 @@ Plenty of things out there are better equipped than you. A nightmare’s cry doe
 
 More than Gifts or Boons, Ki is what sets your character aside from the rest of the world. It is the fuel tank you pull from when the ordinary just isn’t going to cut it. Ki is what takes you from ordinary to extraordinary.
 
-**Ki Pool**: The thing that defines you - your strongest element - is also what defines your Ki Pool. At the start of play, your **Ki Pool is your strongest element+8**. This was an intentional design choice. Nothing else about your build effects your Ki Pool. The Nerdy Hacker and the Brick draw from the same font of power and every character in the game starts with a Ki Pool somewhere between 13 and 18.
+**Ki Pool**: The thing that defines you - your strongest element - is also what defines your Ki Pool.
+
+At the start of play, your **Ki Pool is your strongest element+8**. This was an intentional design choice. Nothing else about your build effects your Ki Pool. The Nerdy Hacker and the Brick draw from the same font of power and every character in the game starts with a Ki Pool somewhere between 13 and 18.
 
 This is deliberate. Everyone in 20 Below is supposed to have plenty of Ki to draw upon.
 
@@ -331,7 +335,9 @@ This is how damage gets over the levees. A boosted die from a character with a 1
 
 ### Losing Health, Poise and Sanity
 
-The three health statistics are collectively called the Vital Statistics. Each level you have in Health, Sanity and Poise represent one level of damage. As mentioned above, each Damage Die that makes it over a wall deals knocks out one level of damage. It’s pretty straightforward.
+The three health statistics are collectively called the Vital Statistics. Each level you have in Health, Sanity and Poise represent one level of damage.
+
+As mentioned above, each Damage Die that makes it over a wall deals knocks out one level of damage. It’s pretty straightforward.
 
 What we haven’t covered is what happens at 0 and below.
 
@@ -377,7 +383,7 @@ Each Level you have gives you one negative Level on the same track. If you have 
 
 So dying here is a thing somebody decides to do to you. Something has to want you dead and be given the time to manage it.
 
-**Getting back up.** Two things end Dying. Spend a Fate Token and you’re back at 1 Health Level, conscious and able to act - and you can spend it while you’re out cold, because fate doesn’t need you awake. Or somebody stabilizes you - First Aid, a trauma kit, a Gift that says so - and you’re at 0: not Dying any more, still unconscious, and healing at the normal rates from there.
+**Getting back up.** Spend a Fate Token at 0 or anywhere below it and you’re back at 1 Health Level, conscious and able to act - and you can spend it while you’re out cold, because fate doesn’t need you awake. If you’re Dying, there’s one other way out: somebody stabilizes you - First Aid, a trauma kit, a Gift that says so - and you’re at 0: not Dying any more, still unconscious, and healing at the normal rates from there.
 
 **Named and unnamed.** All of this is for player characters and the NPCs your GM has given a name. An unnamed NPC who hits 0 is out of the fight and out of the story, and whether that’s dead or down is the GM’s call.
 
@@ -437,6 +443,9 @@ A Skill takes regular work across that time from someone Trained in it - and for
 | Missing Fingers | Disadvantage on Crafting, Electronics and Security by hand. |
 | Limp | Disadvantage on Acrobatics, and in chases on foot. |
 | Scarred Lungs | Disadvantage on endurance checks in smoke, cold or thin air. |
+
+| Scar | Effect |
+|---|---|
 | Weather in the Joints | In cold or rain, Disadvantage on Athletics and Acrobatics. |
 | Tender Spot | Ki can’t preserve the first Health Level you lose in a Scene. |
 | Disfigured | Disadvantage on Disguise. People who’ve seen you once remember you. |
@@ -447,6 +456,8 @@ A Skill takes regular work across that time from someone Trained in it - and for
 | Burn Scars | Soak counts 1 lower against fire and heat. |
 | Old Break | A hit that costs 2 or more Health Levels also leaves you Off Balance. |
 | Wheeze | Disadvantage on Stealth when you’ve moved this round. |
+
+<img src="/docs/assets/art/ch04-badly-set-arm.png" alt="A painted X-ray of a forearm on a light box, both bones broken and badly set, glowing cold blue in the dark." style="display:block;width:100%;margin:0">
 
 **Social scars**
 
@@ -463,6 +474,9 @@ A Skill takes regular work across that time from someone Trained in it - and for
 | Rattled | Losing a Poise Level leaves you Distracted. |
 | The Nickname | Ridicule that uses it is at Advantage against you. |
 | Out of Place | Disadvantage on Etiquette at anything formal. |
+
+| Scar | Effect |
+|---|---|
 | It’s on Video | Once a session the GM can say someone in the Scene has seen it. Disadvantage on Persuasion with them. |
 | Can’t Let It Go | When it’s thrown at you in public, Disadvantage on everything else until you answer it. |
 | Nervous Laugh | Disadvantage on Charm and Seduction when it matters. |
@@ -472,6 +486,8 @@ A Skill takes regular work across that time from someone Trained in it - and for
 | On the Record | Disadvantage on Bureaucracy and Law wherever the record exists. |
 | Stage Freeze | Your first Social roll in front of a crowd each Scene is at Disadvantage. |
 | Touchy Subject | Ki can’t preserve Poise against a Social attack that brings it up. |
+
+<img src="/docs/assets/art/ch04-cracked-mirror.png" alt="A tired face in a cracked bathroom mirror under a bare bulb, the cracks running through the reflection." style="display:block;width:100%;margin:0">
 
 **Mental scars**
 
@@ -488,6 +504,9 @@ A Skill takes regular work across that time from someone Trained in it - and for
 | Paranoid | You can’t be Helped by anyone you haven’t known a Month. |
 | Startle | A sudden loud noise costs you Fast for the round. |
 | Drifts | Once a session the GM can say you drift. Disadvantage on Perception for that Scene. |
+
+| Scar | Effect |
+|---|---|
 | Insomnia | Miss a Full Night’s Rest and you wake Exhausted. |
 | The Voice | You answer it under your breath. Disadvantage on Stealth. |
 | Survivor’s Guilt | While an ally is Dying, you can’t spend a Fate Token on yourself. |
@@ -670,7 +689,7 @@ You can’t attack. Your other action can still move you. Attacks against you ar
 
 <p class="block-title" markdown="span">Grab</p>
 
-from Melee, an attack, then your Potence in dice against its Soak. Any one over and it’s Grabbed.
+from Melee, an attack, then your Potence in dice against its Soak. Any one over and it’s Grabbed. Getting free is one action: your Potence in dice against its Potence.
 
 </div>
 
@@ -771,6 +790,8 @@ Not every meter costs a meter.
 **Rough** ground - mud, deep snow, rubble, undergrowth, knee-deep water - costs two meters of movement for every one. 
 **Wild Land** - bog, a collapsed building, a thicket, drifts past your waist - costs three.
 
+![A man in a dark coat climbs down a dense field of broken brick and rubble toward a patch of bare ground at dusk.](/docs/assets/art/ch04-rubble-field.png)
+
 You can push through it. Once a turn, when your movement takes you onto bad ground, roll **Athletics at Difficulty 6**. A success crosses Rough as if it were clear, and Wild Land as if it were Rough - never better. A failure pays the full cost. Athletics is Earth by default, but your Descriptors can argue for another Element, the same as any Skill.
 
 **Footing** is different from ground. Ice, a slick deck, loose scree - walk across it carefully and nothing happens. Dash, Sprint or Bulldoze across it and you roll Athletics at 6, and a failure puts you down Prone.
@@ -829,7 +850,9 @@ Fall short and you land at your Air distance - and if that’s over the drop, yo
 
 Swimming can’t be done untrained. If you don’t have the Swimming Skill and you end up in deep water, the No-air clock starts right away, unless you’ve got hold of something that floats.
 
-If you can swim, you swim at your Movement Rate. Staying up is the hard part. In calm water you get your Stamina in Hours for free; in rough water - a current, waves, or swimming with weight - your Stamina in Minutes. After that, roll Water plus Difficulty once an Hour (or a Minute), starting at 8 in calm water and 6 in rough, one step harder every roll. Each failure is a level of Exhausted, and Exhausted 5 means you go under. Cold water piles its own Exhausted on top, which is how a winter river kills a strong swimmer.
+If you can swim, you swim at your Movement Rate. Staying up is the hard part. In calm water you get your Stamina in Hours for free; in rough water - a current, waves, or swimming with weight - your Stamina in Minutes.
+
+After that, roll Water plus Difficulty once an Hour (or a Minute), starting at 8 in calm water and 6 in rough, one step harder every roll. Each failure is a level of Exhausted, and Exhausted 5 means you go under. Cold water piles its own Exhausted on top, which is how a winter river kills a strong swimmer.
 
 #### Creatures that move differently
 
@@ -951,6 +974,9 @@ The world hurts people without anybody swinging anything, and all of it runs on 
 |---|---|
 | **Falling** | 1 die per 4 meters, up to 5 dice. Halved into water, deep snow or a hedge |
 | **Fire** | A burning room: 1 die per round you stay. On fire yourself: 2 dice per round until it's out |
+
+| Hazard | What it does |
+|---|---|
 | **Vehicle** | 1 die per 10 MPH / 16 km/h, no cap |
 | **No air** | Stamina rounds free, then 1 Health Level per round. Soak doesn't help |
 | **Cold and heat** | Levels of Exhausted, not Health |
@@ -1005,6 +1031,17 @@ Drowning, smoke, a bag over your head - you have Stamina rounds. After that it i
 | Dressed for the cold | Nothing happens |
 | Underdressed | 1 level per hour |
 | Wet, in a wind, or genuinely twenty below | 1 level per half hour |
+
+</div>
+
+![A lone figure on an empty desert road under a white sun, the air rippling above the asphalt.](/docs/assets/art/ch04-heat-shimmer.png)
+
+<div class="aside aside--accent" markdown="1">
+
+<p class="block-title" markdown="span">Cold and heat<span class="block-pill">continued</span></p>
+
+| Conditions | Exhausted |
+|---|---|
 | In cold water | 1 level per minute |
 | Working hard in real heat | 1 level per hour |
 | No water in the heat | 1 level per hour, whatever you are doing; nothing clears until you drink |
@@ -1036,8 +1073,17 @@ Every time you’re exposed - you look at it, touch it, breathe it, sleep near i
 | 2 | **Pull** | You want to go back to your locus. You’re Distracted near it, or when something keeps you from it. | Each day away takes a level off, but the wanting lasts a week for every day you spent at Pull or worse. |
 | 3 | **Marked** | Your locus’s mark, which you may or may not notice, and anyone who touches it risks catching it too. | Only your locus’s cure - something rare, and somebody out there knows what. |
 | 4 | **Conduit** | You read as unnatural, and reality goes thin around you: Kotodama costs less near you, for everyone. | Only destroying or sealing your locus brings you back from here. |
+
+| Level | Name | What it means | How it clears |
+|---|---|---|---|
 | 5 | **Claimed** | It has you. If you keep playing, it’s steering you now. | The party’s Kotodama - six Fate Tokens or more. Whether the character leaves play is up to you and your GM. |
 
-Up to Conduit, you can burn a Fate Token per level to claw your way back down, all the way to nothing. Every level you burn counts against the spends you can make in a Scene, because Corruption is meant to be that hard to shake. The pull stays either way.
+Up to Conduit, you can burn a Fate Token per level to claw your way back down, all the way to nothing. Every level you burn counts against the spends you can make in a Scene, because Corruption is meant to be that hard to shake. Burned Tokens are gone, too: they don’t go to the GM the way other spends do. The pull stays either way.
+
+</div>
+
+<div class="wide" markdown="1">
+
+![Two old hands in the velvet sleeves of an occultist's robe pull a glowing violet thread of fate taut between them, under a vast glowing web of fate threads in the dark above.](/docs/assets/art/ch04-thread-of-fate.png)
 
 </div>

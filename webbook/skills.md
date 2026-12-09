@@ -292,7 +292,7 @@ Hiding objects, caches, or hideouts from a determined search.
 
 <div class="skill-flavour" markdown="1">
 
-Your body is far more flexible than people give you credit for. The ways your can bend your body and twist your joints are downright unnerving to many people.
+Your body is far more flexible than people give you credit for. The ways you can bend your body and twist your joints are downright unnerving to many people.
 
 </div>
 
@@ -828,6 +828,12 @@ Plotting a course and avoiding getting lost, on foot, by vehicle, or otherwise.
 
 </div>
 
+<div class="wide" markdown="1">
+
+<img src="/docs/assets/art/ch05-pentagram.png" alt="A chalk pentagram on old floorboards, a lit candle at each of its points, an open book at its edge." style="display:block;width:100%;margin:0 0 .5em">
+
+</div>
+
 <div class="skill skill--fire" markdown="1">
 
 <p class="block-title" markdown="span">Networking<span class="block-pill">Fire</span></p>
@@ -1010,6 +1016,8 @@ Broad scientific knowledge. One Skill covers every discipline - chemistry, biolo
 
 </div>
 
+<img src="/docs/assets/art/ch05-lockpick.png" alt="Two hands picking an old brass door lock, a tension wrench and a rake pick both in the keyhole." style="display:block;width:100%;margin:0 0 .5em">
+
 <div class="skill skill--earth" markdown="1">
 
 <p class="block-title" markdown="span">Security<span class="block-pill">Earth</span></p>
@@ -1030,7 +1038,7 @@ Bypassing physical locks, safes, and alarm systems.
 
 <div class="skill-flavour" markdown="1">
 
-Everybody's body keeps announcing things without permission. A flush that starts at the collarbone. A laugh that arrives half a second late. A hand that keeps going back to the same glass. You read all of it, and then - this is the part that matters - you answer it. You slow down when she slows down, you let the pause run a beat past comfortable, and you let your own tell show, because nobody has ever fallen for somebody who gave away nothing.
+Everybody's body keeps announcing things without permission. A flush that starts at the collarbone. A laugh that arrives half a second late. You read all of it, and then you answer it. You slow down when she slows down, you let your own tell show, because nobody has ever fallen for somebody who gave away nothing.
 
 </div>
 
@@ -1164,6 +1172,8 @@ Operating and interpreting complex consoles, sensors, and industrial or vehicle 
 
 </div>
 
+<img src="/docs/assets/art/ch05-library.png" alt="A towering library bookshelf with a rolling ladder, a brass lamp lighting the shelves, loose papers falling through the dark." style="display:block;width:100%;margin:0">
+
 <div class="skill skill--earth" markdown="1">
 
 <p class="block-title" markdown="span">Thrown Weapons<span class="block-pill">Earth</span></p>
@@ -1196,7 +1206,7 @@ Each tier adds to the ones under it.
 
 <div class="skill-flavour" markdown="1">
 
-The ground keeps a record of everything that crosses it, for a while, and you can read most of it before the weather takes it back. A deer, a man, or a vehicle that left the road two days ago - it reads the same either way. Weight, direction, and how recently. Four of them came through here, one carrying something heavy, and they stopped longer than they meant to. All of it is in the dirt if you slow down enough to look.
+The ground keeps a record of everything that crosses it and you can read most of it before the weather takes it back. A deer, a man, or a vehicle that left the road two days ago - it reads the same either way. Four of them came through here, one carrying something heavy, and they stopped longer than they meant to. All of it is in the dirt if you slow down enough to look.
 
 </div>
 

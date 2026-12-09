@@ -438,17 +438,15 @@ The reach/exclusivity of the license, membership, clearance, or legal right.
 
 </div>
 
-<div class="resource-level resource-level--4" markdown="1">
-
-<span class="resource-n">4</span>High-level clearance - classified access, executive-level standing
-
 </div>
 
-<div class="resource-level resource-level--5" markdown="1">
+<div class="wide" markdown="1">
 
-<span class="resource-n">5</span>Near-total access - opens virtually any door in its domain
+<img src="/docs/assets/art/ch07-system-access.png" alt="A young hacker in a dark hoodie, face lit blue by a wall of monitors, types in a dark room at night while a building floor plan glows on the main screen." style="display:block;width:100%;margin:0 0 .55em">
 
-</div>
+**4** High-level clearance - classified access, executive-level standing
+
+**5** Near-total access - opens virtually any door in its domain
 
 </div>
 

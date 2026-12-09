@@ -89,7 +89,7 @@ def flavours(kind, fn):
         title, first = m.group(1).strip(), m.group(2).strip()
         name = title[:title.find(" (")].strip() if title.endswith(")") \
             else title
-        if name.endswith("(continued)"):
+        if title.endswith("(continued)"):
             continue
         if first.startswith(("**", ":::", "|", "- ")):
             raise SystemExit("REFUSING - %s's first line is not a description:"

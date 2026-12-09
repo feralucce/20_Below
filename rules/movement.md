@@ -237,5 +237,5 @@ A Slow round is **one empowered action**, plus a 1m step before or after it. A b
 - **Help** (one action) - if you're at least **Trained** in the Skill, an ally's next roll has **Advantage**. You must be able to reach them, or the thing they're doing, and you share a catastrophic failure ([Helping](rules.md#helping)).
 - **Ready** (one action) - hold it for a trigger you name ("when it comes through the door"); it resolves when the trigger happens.
 - **Small actions** - drawing, swapping or stowing a weapon, or using a simple item, takes **one action**.
-- **Escape a hold** - see [Grabbed](rules.md#grabbed).
+- **Escape a hold** (one action) - your **Potence in d10s against the grabber's Potence** (or the grip's Hardness). Any die over, and you're free. See [Grabbed](rules.md#grabbed).
 - **Belly Down** (free), **Stand up** (one action), **Recover from Prone** (one action) - see [Getting Low](#getting-low).

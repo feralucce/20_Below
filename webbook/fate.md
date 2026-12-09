@@ -44,6 +44,22 @@ The list of starter Natures, and the guide to writing your own, are in **Creatin
 
 **GM Discretion** - the GM can directly award a Fate Token for good roleplay or a clever idea, independent of the other triggers above.
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-lucky-number.png" alt="A woman at a bar stares wide-eyed as two ten-sided dice flare violet on the counter">
+
+<p class="caption">Lucky Number</p>
+
+</figure>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-fate-tokens.png" alt="A man's hands frame a small glowing point of golden light in a dark room">
+
+<p class="caption">Fate Tokens</p>
+
+</figure>
+
 **No double-dipping**: a single scene beat pays out **at most one Fate Token**, even if it could honestly be described as both playing to your Nature and invoking a Flaw (or any other two triggers above) at once - e.g. a Soft-Hearted character with a Caregiver Nature stopping to help someone vulnerable. Pick whichever source fits best and pay out once.
 
 ## Holding Fate Tokens
@@ -66,7 +82,7 @@ Fate Tokens are spent on Kotodama, or on any of the following, each a flat **1 F
 
 **Refill Ki** - your Ki pool refills completely, right there in the moment, no need to wait for a rest.
 
-**Get Back Up** - spent while Dying, it puts you at **1 Health Level**, conscious and able to act. You can spend it while unconscious.
+**Get Back Up** - spent at 0 Health Levels or below, it puts you at **1 Health Level**, conscious and able to act. You can spend it while unconscious.
 
 Characters with Iron Will may also spend 1 Fate Token to **Assert Your Will** - declare “my will is my own” and flatly negate an attempt to intimidate or dominate you, no roll. A micro-Kotodama: same shape as the main mechanic, but flat-costed and scoped narrowly to defending your own mind.
 
@@ -101,6 +117,14 @@ A Short Rest drops one level of Exhausted; a Full Night’s Rest clears it entir
 **3** - Movement Rate halved, and no Fast actions.
 
 **4** - Every Ki spend costs 1 more.
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-there-were-monsters.png" alt="Two villagers seen from behind at a candlelit cottage window, red eyes watching from the moonlit wood">
+
+<p class="caption">There Were Monsters Once</p>
+
+</figure>
 
 **5** - Unconscious, until somebody gets you warm, cool, or rested.
 
@@ -154,6 +178,14 @@ Everything above is what one person’s will manages on its own. Past that, the 
 
 **5** - Past any one person - A district keeps its power through a night it had no business surviving; an organization’s records of you are wrong in every copy at once; the storm breaks over the whole valley exactly when it’s needed; everyone who died in one specific event is found alive; a standing order changes and nobody can name who gave it
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-shout.png" alt="A man shouting in a ruined brick street as rings of light tear reality open around him">
+
+<p class="caption">Shout</p>
+
+</figure>
+
 **6+** - Universe-altering - The dead of a war aren’t dead, and never were; a language nobody has spoken in three hundred years is the one everyone grew up speaking; a continent that was on no map has always been there; a law of physics has an exception, and always did
 
 At six and beyond you’ve stopped changing what happened. You’re changing what was always true - and everyone alive remembers it that way, because their agreement is what you rewrote.
@@ -185,6 +217,14 @@ How hard the claim is to explain away afterward, independent of how big it is. A
 **Murmur, +1** - Technically still possible, a notable stroke of luck a skeptic would talk themselves out of suspecting - Every camera on this block happened to be pointed the wrong way. The agreement bends. It doesn’t break.
 
 **Shout, +3** - Flatly breaks what anyone present believes is possible - no rationalizing it away, and it’s remembered - A locked vault door swings open with no one touching it.
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-clear-the-room.png" alt="A woman alone in a vast empty parking garage at night, looking around under one flickering light">
+
+<p class="caption">Clear the Room First</p>
+
+</figure>
 
 Three, not two, because a Shout costs you twice. You overrule the agreement, and then everyone who watched you do it walks away believing something impossible happened - which is its own change to the world, and you’re paying for that one too.
 
@@ -260,16 +300,24 @@ Nothing is created and nothing is destroyed. It only ever changes sides.
 
 Rather than Fate Tokens just draining from players into nothing, **when a player spends a Fate Token, the GM gains one** in a separate GM-side pool - spending isn’t just depletion, it’s a transfer of leverage from the players’ side of the table to the GM’s.
 
-**A special NPC’s own Tokens never reach the pool.** An NPC who holds Fate Tokens of their own spends them the way a player does, but a Token an NPC spends is simply gone. If it went into the GM’s pool, the GM could fill their own bowl.
+**A special NPC’s own Tokens never reach the pool.** An NPC who holds Fate Tokens of their own spends them the way a player does, but a Token an NPC spends is simply gone. If it went into the GM’s pool, the GM could fill their own bowl. Tokens burned off Corruption never reach it either.
 
 The pool buys three things, and every one of them is the world acting rather than a bonus bolted onto somebody’s die roll.
 
 **A Twist - 1, 3, or 5+ Tokens.** Escalate what is already in motion. One Token is a small complication - the door was alarmed after all. Three is a real turn in the scene - the ambush was a distraction. Five or more reshapes the arc - the ally you saved owed somebody else a debt first, and they have come to collect.
 
-**A Claim - priced exactly like yours.** The GM asserts a fact into the fiction, paying the same Magnitude, Range and Plausibility that a player would, off the same tables. The world is doing precisely what you do, by the same rules. This is what the pool is really for.
+**A Claim - priced exactly like yours.** The GM asserts a fact into the fiction, paying the same Magnitude, Range and Plausibility that a player would, off the same tables. The world is doing precisely what you do, by the same rules, and since the pool is already a pool, it can reach Magnitude 5 and up without anybody to share the cost. This is what the pool is really for.
 
-**Hardening - 1 Token per point.** The consensus digs in. Each Token raises the cost of the players’ next Kotodama in this Scene by 1. It is the opposite number to a thin place, and it is what makes a claim somewhere the world is paying attention to genuinely expensive.
+**Hardening - 1 Token per point.** The consensus digs in. Each Token raises the cost of the players’ next Kotodama in this Scene by 1. It is the opposite number to a thin place, and it is what makes a claim somewhere the world is paying attention to genuinely expensive. A pooled claim is one Kotodama, so Hardening lands on it once, on the total.
 
 **And the rule that outranks all three: the pool never undoes a claim that was paid for.** A fact the players bought is true and stays true. The GM’s Tokens buy what happens next, never a reversal. They asserted the guard was already asleep, so he is - and he was due to check in ten minutes ago, and somebody has just noticed he hasn’t.
 
 **Since the GM gains a Fate Token for every one a player spends, a bigger Kotodama spend automatically hands the GM proportionally more leverage** - no separate consequence math needed. Small edits barely move the GM’s pool; massive pooled edits load it up considerably.
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch10-gm-pool.png" alt="A hooded figure sprinkling violet motes of light over a lamp-lit tabletop game where five players play on, unaware">
+
+<p class="caption">The GM's Own Pool</p>
+
+</figure>

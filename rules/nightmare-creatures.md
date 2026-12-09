@@ -19,6 +19,7 @@ Urban-fantasy and horror archetypes, built entirely on this system's own mechani
 - [Hellhound](#hellhound)
 - [Mimic](#mimic)
 - [Plague-Bearer](#plague-bearer)
+- [Culvert Lurker](#culvert-lurker)
 
 ---
 
@@ -126,7 +127,7 @@ Something is still using the body. The body itself stopped being the important p
 
 **Notable Skills**: Athletics TN 5
 
-**Traits**: **Tethered, Not Alive** - immune to Fear and Intimidation, doesn't need to breathe, and taking it past 0 Health Levels only disperses it for the Scene; it re-forms at the corpse's resting place unless the remains themselves are destroyed or the tether is broken by other means (GM's call). **Cold Presence** - anyone within Close range takes Disadvantage on Perception rolls.
+**Traits**: **Tethered, Not Alive** - immune to Fear and Intimidation, doesn't need to breathe, and bringing it to 0 Health Levels only disperses it for the Scene; it re-forms at the corpse's resting place unless the remains themselves are destroyed or the tether is broken by other means (GM's call). **Cold Presence** - anyone within Close range takes Disadvantage on Perception rolls.
 
 </td></tr></table>
 
@@ -250,7 +251,7 @@ Almost never lays a hand on anyone. It doesn't need to. Something closer to a gh
 
 **Potence** 2 · **Initiative** 2 · **Psyche** 3 · **Ferocity** 1 · **Presence** 3 · **Stamina** 10
 
-**Cry** (once per Scene): 3 dice, Far, **Mental** - no to-hit roll required; it lands on anyone who hears it. Dice resolve per-die against Psyche as normal, a connecting die costing a Sanity Level same as any other Mental attack, and repeated failures in the same Scene can push a target to Overwhelmed.
+**Cry** (once per Scene): 6 dice, Far, **Mental** - no to-hit roll required; it lands on anyone who hears it. Dice resolve per-die against Psyche as normal, a connecting die costing a Sanity Level same as any other Mental attack, and repeated failures in the same Scene can push a target to Overwhelmed.
 
 **Notable Skills**: Perception 7 vs. Stealth, Athletics TN 6
 
@@ -327,5 +328,23 @@ Shows up wherever something is already going wrong and makes sure it keeps going
 **Notable Skills**: Perception 8 vs. Stealth, Athletics TN 6
 
 **Traits**: **Wading Through Sickness** - immune to any disease or poison effect, including its own.
+
+</td></tr></table>
+
+<table class="adversary-card"><tr><td markdown="1">
+
+### Culvert Lurker
+
+About the weight of a big man, built low and heavy, and it lives in the storm drains under a town. It doesn't roam. It waits in a culvert or a sewer main until something comes close to the grate, then comes out of a gap nothing that size should fit through. The pipe is where it's safest: it can strike from inside one, and anything reaching in after it is cramped and half blind. A party that follows it into the drain is fighting on its terms, so the usual answer is to flush it, bait it, or block its way back.
+
+**Soak** 3 · **Attack** 7 · **Defense** 5 · **Mental Defense** 4 · **Health Levels** 8 · **Movement Rate** 8m
+
+**Potence** 3 · **Initiative** 5 · **Psyche** 3 · **Ferocity** 2 · **Stamina** 2
+
+**Bite**: 4 dice, Melee
+
+**Notable Skills**: Stealth 5 vs. Perception, Athletics TN 8
+
+**Traits**: **Pipe-Born** - moves through [tight spaces](movement.md) at its full Movement Rate, and can attack from inside one, and attacks against it there are still at Disadvantage.
 
 </td></tr></table>

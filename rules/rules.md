@@ -53,7 +53,7 @@ Per-Attribute example tasks (a Fire example vs. an Earth example at the same Dif
 
 If a character has no applicable Skill for the task, they still roll - but **the Attribute does not apply**. Target number is **Difficulty alone** (0-10), not Attribute + Difficulty. Having an applicable Skill is what lets the Attribute apply at all.
 
-This is intentional: under the 2d10 curve, an untrained character faces poor odds at anything above Difficulty 5 or so, and Difficulty 0 (Nearly Impossible) is a flat impossibility untrained (target 0 is below 2d10's minimum roll of 2).
+This is intentional: under the 2d10 curve, an untrained character faces poor odds at anything above Difficulty 5 or so, and at Difficulty 0 or 1 the target is below 2d10's minimum roll of 2, so only a critical success gets through. **A roll of 2 always succeeds**, trained or not: a 1-in-100 long shot, never a flat impossibility.
 
 ### Opposed Rolls
 
@@ -79,7 +79,7 @@ With nothing coming and nobody watching, a character can trade time for a better
 
 ### Time Bands
 
-A standard ladder of duration used wherever a rule needs to name "how long": **Round → Minute → Hour → Scene → Day → Week → Month → Year → Decade → Century**. A **Round** is about **6 seconds**, so a Minute is exactly 10 of them. The **Round** is the base unit - any duration described elsewhere in the rules is stated in Rounds unless a longer band is explicitly named.
+A standard ladder of duration used wherever a rule needs to name "how long": **Round → Minute → Hour → Scene → Day → Week → Month → Year → Decade → Century**. A **Round** is about **6 seconds**, so a Minute is exactly 10 of them. The **Round** is the base unit - any duration described elsewhere in the rules is stated in Rounds unless a longer band is explicitly named. **One exception:** the harshest rates on the [cold and heat](#common-hazards) table run every **half hour**, splitting the Hour band. Nothing else does.
 
 ### Rests
 
@@ -346,11 +346,11 @@ Poise mirrors [Health Levels](#health-levels), tracking composure under Social a
 Every character starts with **5 Health Levels**, flat, before anything else is added.
 
 - **`PC Health Levels = 5 + Health (sub-stat)`** - the flat baseline, plus whatever a PC invests in Water's Health sub-stat.
-- **NPCs are built the same way as PCs** - most with the Character Creator, at the power level the GM chooses - so their Health Levels follow the same formula. A Gifted NPC has Ki the way a PC does; an ordinary one has [1 Ki](fate.md#ki-the-pool). Only a special NPC holds Fate Tokens of their own.
+- **NPCs are built the same way as PCs** - most with the Character Creator, at the power level the GM chooses - so their Health Levels, [Poise](#poise) and [Sanity](#sanity) follow the same formulas. A Gifted NPC has Ki the way a PC does; an ordinary one has [1 Ki](fate.md#ki-the-pool). Only a special NPC holds Fate Tokens of their own.
 
 At **0 Health Levels**, a character falls unconscious and can't act. **Below 0 they are Dying**: still unconscious, and out of the fight until something gets them up. **Dying doesn't get worse on its own** - only further damage moves a character toward death. Health Levels can still be tracked into negative territory from further damage, and **the negative range mirrors the positive one** - a character with 7 Health Levels is unconscious at 0, Dying from −1, and dead at −7. Whatever it took to put them down, it takes that much again to finish them. Ordinarily that range plays out off-screen, since an unconscious character can't act or be aware of it; [Unstoppable](boons.md#boon-list) is the exception that lets a character stay conscious and act throughout it instead of blacking out at 0.
 
-**Getting up.** A Dying character can spend a Fate Token on [Get Back Up](fate.md#fate-triggers) - even while unconscious - and is at **1 Health Level**, conscious and able to act. **Stabilizing** them - First Aid, a trauma kit, or a Gift that says so - brings them to **0** instead: no longer Dying, still unconscious, and healing at the normal rates from there.
+**Getting up.** A character at 0 Health Levels or below can spend a Fate Token on [Get Back Up](fate.md#fate-triggers) - even while unconscious - and is at **1 Health Level**, conscious and able to act. **Stabilizing** a Dying character - First Aid, a trauma kit, or a Gift that says so - brings them to **0** instead: no longer Dying, still unconscious, and healing at the normal rates from there.
 
 Falling unconscious at 0 is unconditional - it happens on the way down no matter how tough a character is. **The symmetry below zero is the point.** Everyone gets the same second chance their own toughness already earned them, rather than a separate allowance bolted on beside it. A character who put nothing into Health still has five Levels and five more below zero: quick to drop, but never one unlucky round from a funeral because of a choice made at creation. Every point of Health is still worth two hits - one before they drop, one after.
 
@@ -627,7 +627,7 @@ Held: a hand, a jaw, a coil, a will.
 
 **A Grabbed character's Movement Rate is 0, and they roll at Disadvantage on everything except escaping or attacking whatever holds them.**
 
-Escaping is a contested roll against the grabber's **Potence** - or against its Hardness where the grip is a thing rather than a person, GM's call - the same contest [Psychokinesis / Telekinesis](gifts.md#psychokinesis--telekinesis) already uses.
+Escaping is [Grab](movement.md#combat-actions) run backwards: one action, rolling your own **Potence in d10s**, each die against the grabber's **Potence** - or against its Hardness where the grip is a thing rather than a person, GM's call. **Any die over, and you're free.**
 
 #### Prone
 
@@ -726,7 +726,7 @@ Corruption is not damage and not a Vital. It is its own track, **0 to 5**, and a
 - **Marked** needs **your locus's cure**.
 - **Conduit** needs **your locus destroyed or sealed** - bound, buried, cut off. The source itself is never destroyed.
 - **Claimed** needs a major **Kotodama**: **6 or more Fate Tokens**, pooled by the party, to disentangle the character from the source. Each character who puts in uses one [counted spend](fate.md#staminas-job).
-- **At levels 1 to 4, the player can burn [Fate Tokens](fate.md), one per level, to remove levels**, all the way to 0. **Each level burned is one [counted spend](fate.md#staminas-job)** - Corruption is serious. The pull stays, and its timer doesn't reset.
+- **At levels 1 to 4, the player can burn [Fate Tokens](fate.md), one per level, to remove levels**, all the way to 0. **Each level burned is one [counted spend](fate.md#staminas-job)** - Corruption is serious. The pull stays, and its timer doesn't reset. **Burned Tokens are gone**: unlike every other spend, they never reach the [GM's pool](fate.md#the-gms-own-pool).
 
 Corruption costs no Sanity. Sanity is for shock, and the Corrupted are rarely shocked - they're calm, and they explain it away. Everyone else notices first.
 

@@ -34,6 +34,8 @@ Eighteen entries bend that rule, and I’d rather flag each one where it sits in
 
 Flaws are the mirror image of all this - mostly non-numeric, and they pay you points instead of charging them. The difference is that every Flaw comes in Levels, 1 to 5.
 
+<img src="/docs/assets/art/ch06-animal-rapport.png" alt="A person in a coat and hat on a park bench under live oaks at dusk, a stray dog at their knee, a cat asleep beside them and pigeons at their feet." style="display:block;width:100%;margin:0 0 .5em">
+
 ## The Boon List
 
 <div class="boon" markdown="1">
@@ -277,6 +279,8 @@ You saw a man fold himself into an acrylic box on The Gong Show and decided you 
 For Escapology rolls, treat your Skill Training Tier as one tier higher than your actual tier, with a minimum of Trained - even an Untrained character rolls Escapology as if Trained. Trained rolls as if Adept, Adept as if Expert, Expert as if Master. (Master stays Master.)
 
 </div>
+
+<img src="/docs/assets/art/ch06-enchanting-voice.png" alt="A singer in a red dress at a stand microphone in a spotlight in a smoky jazz club, the audience seen from behind, every one of them turned toward her." style="display:block;width:100%;margin:0 0 .55em">
 
 <div class="boon" markdown="1">
 
@@ -806,6 +810,8 @@ A Full Night’s Rest only requires **3 hours** of actual sleep to grant its ful
 
 </div>
 
+<img src="/docs/assets/art/ch06-restful-trance.png" alt="A person sitting cross-legged in meditation on an old rooftop at dawn, eyes closed, a sleeping city in morning mist below." style="display:block;width:100%;margin:0 0 .55em">
+
 <div class="boon" markdown="1">
 
 <p class="boon-name" markdown="span">Special Movement (3 (Lesser), may be purchased multiple times)</p>
@@ -904,7 +910,15 @@ Bought as one of four tiers (each includes every lower tier’s benefit - no nee
 
 </div>
 
-<div class="boon-tier" markdown="1">
+</div>
+
+<img src="/docs/assets/art/ch06-charms.png" alt="A long string of lucky charms hanging in an old shop window: a horseshoe, a key, a die, a brass hand, a coin, a rabbit's foot, a bell and glass beads." style="display:block;width:100%;margin:0">
+
+<div class="boon" markdown="1">
+
+<p class="boon-name" markdown="span">Trained by a Master (1, 3, 5, or 7)<span class="boon-cost">continued</span></p>
+
+<div class="boon-flavour" markdown="1">
 
 **Tier 2 (3, Lesser)**: 2 named Skills, 2 uses per session.
 
@@ -958,7 +972,7 @@ Being reduced to 0 Health Levels doesn’t render you unconscious - you keep goi
 
 <div class="boon-flavour" markdown="1">
 
-You never understood why people are constantly worried about the weather. You simply don't make it an issue. Heat that melts the dog, cold that drives people inside, hurricane force winds - none of it stops you. The cold never bothered you, anyway
+You never understood why people are constantly worried about the weather. You simply don't make it an issue. Heat that melts the dog, cold that drives people inside, hurricane force winds - none of it stops you.
 
 </div>
 

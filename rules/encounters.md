@@ -20,6 +20,8 @@ Party Budget    = 0.7 × party damage dice × party Health Levels ÷ min(10, 10 
 
 `Threat ÷ Budget` gives the band. The `n²` is not a fudge: more creatures deal more damage **and** survive longer to keep dealing it, so both terms scale with the count.
 
+**Mixed groups go a kind at a time.** Weigh each kind on its own - its count squared times its Threat, against the Budget at **its own Ferocity** - and add the ratios together. Three wolves are nine times one wolf; a bear added to them is just one bear.
+
 `0.7` is the party's average chance to connect, the one term not read off a sheet. `10 + Ferocity` is there because a creature's natural weapons are **boosted**: each die adds the creature's Ferocity against Soak (see [Attack by Role](#attack-by-role)). Most creatures have Ferocity 2.
 
 | Threat ÷ Budget | Band | Outcome |
@@ -70,7 +72,7 @@ A creature's Attack comes from what it does when it fights, not from its size or
 
 **Natural weapons are boosted.** A creature's bite, claws, gore, sting and the like add its **Ferocity** to each die against Soak, the way a character's Ki Infusion does, so even Soak 10 is not a wall against an animal. Social lines are not boosted, and neither are weapons a creature or person carries.
 
-**Traits** are written in terms of existing rules - Advantage, Disadvantage, Ki, Range Bands, conditions - never a new subsystem.
+**Traits** are written in terms of existing rules - Advantage, Disadvantage, Ki, Range Bands, conditions - never a new subsystem. A creature has **1 Ki**, the same as an [ordinary NPC](rules.md#health-levels), unless its card says otherwise, so a Trait that costs 1 Ki is something it does once, not every turn.
 
 Check any new creature by computing its Threat and comparing it against a creature already in the index.
 

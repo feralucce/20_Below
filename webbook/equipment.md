@@ -29,6 +29,14 @@ Each weapon’s **Damage** rating is how many d10 it rolls on a hit, resolved pe
 
 **Reload** is the action cost to refill a weapon’s Ammo back to full once it runs dry.
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-porch.png" alt="A shotgun leaning by a screen door on a New Orleans porch at dusk">
+
+<p class="caption">Weapons &amp; Equipment</p>
+
+</figure>
+
 **Wealth** is the **Wealth** Level an item sits at - how expensive it is, and nothing else. It applies the same way to every table on this page, not just weapons. What that Level gets you for free, what it costs you to reach past it, and how the whole purchase works is in **Wealth at Character Creation**.
 
 **Money is not always the hard part.** Plenty of what follows is perfectly legal to own and still not simple to buy. A handgun means a background check and a dealer who writes your name down. Body armor is restricted in some states and off the table entirely for anyone with a record. A prescription is a conversation with a doctor who keeps records, and a pilot's licence is two years and a medical. None of that is a roll - it is a detail for you and your GM about what it cost you in time, in paperwork, and in who knows your name now. The things with no lawful route at all are gathered under [The Black Market](#the-black-market), which has its own rating and its own rules.
@@ -38,6 +46,14 @@ Each weapon’s **Damage** rating is how many d10 it rolls on a hit, resolved pe
 **Owning it is not carrying it.** A character walks out of creation with more than fits in a coat, and keeps accumulating after. Most of it stays where they left it.
 
 Say what you have on you when a scene starts, and that is what you have - a weapon or two, a bag, whatever is in your pockets. Everything else is at home, in the car, in a locker, in the safehouse: genuinely yours, and genuinely an hour away. Nothing here is tracked by weight and nothing is counted in slots. The only question is whether a person could be walking around with all of it at once, and **Potence** (**Sub-Stat Division**) settles the rare case where the answer turns on how strong you are.
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-attic.png" alt="A figure climbing narrow stairs into an attic with a flashlight">
+
+<p class="caption">What You Can Carry</p>
+
+</figure>
 
 Some of it is never carried at all. Everything under **Property** has an address, and most of **Transport** is parked somewhere. A workshop, a safe, a server rack, a boat - those are places you go, not things you bring, and reaching one in a hurry is a scene of its own rather than a line on a sheet.
 
@@ -999,6 +1015,14 @@ Head. Hardness 4, 2 Health Levels.
 
 </div>
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-coat.png" alt="A man in a dark doorway checking the plate-and-mail armour sewn inside his overcoat">
+
+<p class="caption">Armor</p>
+
+</figure>
+
 <div class="item" markdown="1">
 
 <p class="item-name" markdown="span">Ballistic shield<span class="item-wr">WR 3</span></p>
@@ -1194,6 +1218,14 @@ A one-piece race suit, armor sewn in at the spine, shoulders, elbows and knees, 
 Center of Mass + Arms + Legs. Hardness 3, 2 Health Levels. One-piece; worn openly, no Stealth penalty, doesn't look like armor.
 
 </div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-gearwall.png" alt="A garage pegboard wall hung with a vest, a riot shield, firefighter turnout gear and a sealed suit">
+
+<p class="caption">Light to Heavy</p>
+
+</figure>
 
 <div class="item" markdown="1">
 
@@ -1899,6 +1931,14 @@ Consumed on use: Advantage on a roll to treat Health Levels.
 
 </div>
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-gobag.png" alt="A packed go-bag and survival gear in the open boot of a car at night">
+
+<p class="caption">Ready to Go</p>
+
+</figure>
+
 <div class="item" markdown="1">
 
 <p class="item-name" markdown="span">Gas mask / respirator<span class="item-wr">WR 1</span></p>
@@ -2038,6 +2078,14 @@ A small cylinder with a regulator and a mask, good for about twenty minutes.
 Sustains breathing in a low-oxygen or toxic environment for an extended stretch.
 
 </div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-rooftop.png" alt="A woman on a New Orleans rooftop at dawn coils a rope, a grappling hook at her boots">
+
+<p class="caption">Fifty Feet of Line</p>
+
+</figure>
 
 <div class="item" markdown="1">
 
@@ -4265,6 +4313,14 @@ Damage 5, 300m / 800m. 100 rounds. Reload 1 action. Requires Black Market Access
 
 </div>
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-vault.png" alt="A New Orleans tomb at night, its slab tipped aside, a canvas-wrapped grenade launcher inside">
+
+<p class="caption">Dead Drop</p>
+
+</figure>
+
 ### The Black Market - Disguise & Infiltration
 
 <div class="item" markdown="1">
@@ -4552,6 +4608,14 @@ A reader in a satchel, picking up cards through a coat at walking distance.
 Advantage cloning or bypassing RFID-secured credentials. Requires Black Market Access 1.
 
 </div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch11-drone.png" alt="An armoured combat drone with a gun slung beneath it hovers in a dark warehouse doorway">
+
+<p class="caption">Armed and Airborne</p>
+
+</figure>
 
 <div class="item" markdown="1">
 

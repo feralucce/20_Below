@@ -392,6 +392,10 @@ def strip_markers(md):
     Returns (markdown, how many markers went, how many blocks rejoined).
     """
     md, merged = merge_continuations(md)
+    # Vertical-justify spacers (<div class="vj" style="height:...">) pad a
+    # print page out to its foot. They are page layout like \page, and on
+    # the web they would only add stray gaps.
+    md = re.sub(r'^<div class="vj"[^>]*></div>[ \t]*\n?', "", md, flags=re.M)
     out, n = MARKER.subn("", md)
     return re.sub(r"\n{3,}", "\n\n", out).strip() + "\n", n, merged
 

@@ -104,6 +104,14 @@ So: Skills and Resources are what you buy this month. Boons and Gifts are what y
 
 That spread is the point. If everything cost about the same, every character would end the campaign looking like every other character. Instead you get people who are wide and people who are deep, because they made different bets a year ago.
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch12-ladder.png" alt="A wooden ladder against a brick wall with the Skill tiers Trained, Adept, Expert and Master on its rungs and Untrained on the ground">
+
+<p class="caption">One Rung at a Time</p>
+
+</figure>
+
 ## Skills
 
 Skills are the cheapest thing on the sheet and they always will be. This is where a new character should spend most of their first fifty XP.
@@ -159,6 +167,8 @@ Limiters discount both formulas by 1 XP each, the same way they discount the cre
 
 Adders are flat: 6 for a Lesser, 12 for a Greater, whether you buy them the day you take the Gift or two years later. Unlike levels, they don’t get more expensive with time.
 
+Limiters, on the other hand, are forever. There is no price to remove one, because removing one isn’t a thing you can do. A Limiter isn’t a debt you took on to afford the Gift - it’s part of the description of what the Gift is. The Gift that only works in moonlight is a different ability from the one that works anywhere, and no amount of XP turns the first into the second.
+
 <div class="wide" markdown="1">
 
 <p class="block-title" markdown="span">Gift Adders - creation cost and what it costs later</p>
@@ -169,8 +179,6 @@ Adders are flat: 6 for a Lesser, 12 for a Greater, whether you buy them the day 
 | Greater | 6 | 12 |
 
 </div>
-
-Limiters, on the other hand, are forever. There is no price to remove one, because removing one isn’t a thing you can do. A Limiter isn’t a debt you took on to afford the Gift - it’s part of the description of what the Gift is. The Gift that only works in moonlight is a different ability from the one that works anywhere, and no amount of XP turns the first into the second.
 
 ## Attributes
 
@@ -241,3 +249,11 @@ Ronan’s table plays most weeks and averages a little under four XP a session. 
 Look at the bottom two lines. More than half of Ronan’s year went into one Attribute, and he isn’t finished. The other half bought him a gun he can actually use, a network that answers the phone, a supernatural ability he didn’t have in session one, and the end of something that had been following him since character creation.
 
 That’s a year. Most of it was cheap. The expensive thing was worth waiting for.
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch12-sight.png" alt="A man stands with his eyes closed in an empty lamplit room while a faint silver figure waits in the corner">
+
+<p class="caption">Second Sight</p>
+
+</figure>

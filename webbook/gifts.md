@@ -80,6 +80,15 @@ The alternate form is built once, at creation, spending a points pool (below) on
 
 - **Partial Shift** (Lesser, 3 pts): shift a single body part (hands to claws, eyes, wings) without a full transformation - no action cost, no Gift Check - but only one build-menu option's benefit applies at a time, not the whole form.
 - **Extended Reserve** (Greater, 6 pts): the build-menu pool at every Level is permanently +3 points bigger.
+
+</div>
+
+</div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch08-psychokinesis.png" alt="A young woman stands in a rainy brick alley at night, one open hand held out, while the rain, a trash can, bottles and loose paper hang frozen in the air around her.">
+
 - **Second Form** (Greater, 6 pts): build a second alternate form at creation, chosen independently, with its own full pool for your Level. Switching still triggers the Gift Check each time.
 - **Snap Change** (Lesser, 3 pts): transforming is a Fast action instead of a Slow one. The Gift Check still applies.
 - **Shed Skin** (Greater, 6 pts): once per Scene, when a hit would cost you a Health Level while transformed, you drop back to your normal form instead and ignore that Health Level. You can't transform again until the Scene ends.
@@ -87,11 +96,7 @@ The alternate form is built once, at creation, spending a points pool (below) on
 - **Final Stage** (Greater, 6 pts): once per Scene while transformed, spend 2 Ki: every sub-stat boost in your build counts twice until the Scene ends. When the Scene ends you revert and are Exhausted until your next Short Rest.
 - **Mending Shift** (Lesser, 3 pts): transforming or reverting ends any Bleeding or Envenomed condition on you, as the body rebuilds itself.
 
-</div>
-
-<p class="gift-section">Limiters</p>
-
-<div class="gift-opt gift-opt--limiter" markdown="1">
+**Limiters**
 
 - **Slow to Invoke**: transforming takes a full Minute instead of a Slow action.
 - **Involuntary Trigger**: the form activates automatically under a specific stress condition (mortal danger, strong emotion, GM's call at creation) and can't be suppressed once triggered.
@@ -101,9 +106,9 @@ The alternate form is built once, at creation, spending a points pool (below) on
 - **Keyed Trigger**: you can only transform while holding one specific item chosen at creation (a mask, a charm, a card). Lose it and you can't transform until it's back in your hand.
 - **Carried Weakness**: choose one weakness at creation (fire, silver, cold iron, loud noise). While transformed, attacks that use it against you roll at Advantage.
 
-</div>
+<p class="caption">Psychokinesis / Telekinesis</p>
 
-</div>
+</figure>
 
 <div class="wide" markdown="1">
 
@@ -150,6 +155,11 @@ Animals sense you are a kindred spirit. Your presence doesn’t trigger their in
 <div class="gift-opt gift-opt--adder" markdown="1">
 
 - **Beast Steed** (Lesser, 3 pts): your Animal Companion can carry you as a mount. While mounted, your Movement Rate matches the Companion's own.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Speak for the Wild** (Lesser, 3 pts): once per Scene, ask an animal what it's seen or sensed recently - a real memory read, not just its current instinct-level state.
 - **Swarm Companion** (Lesser, 3 pts): your Animal Companion is a swarm of small creatures (rats, birds, insects) acting as one, not a single creature. Same stats and progression as an ordinary Companion, but immune to attacks that require a single physical target, and takes double dice from any attack that hits an area. Stacks with Second Companion.
 - **Second Companion** (Greater, 6 pts): gain a second Animal Companion, built and advanced identically to the first.
@@ -180,31 +190,23 @@ Animals sense you are a kindred spirit. Your presence doesn’t trigger their in
 
 </div>
 
-<div class="gift-level gift-level--2" markdown="1">
-
-<span class="gift-n">2</span>- Range extends to **Near**. You may now direct the animal to perform one simple task within its natural capabilities (lead you somewhere, retrieve a small object, stand guard, fetch help) in addition to calming or understanding it. Still a Normal action, no Ki. Additionally, you gain a lasting **Animal Companion**, free with this Level - no Ki or point cost - an ordinary creature of your choice, chosen at creation, that stays by your side simply because it likes you. Not summoned or magically bound; it can leave if truly mistreated or endangered, but under normal circumstances it travels and fights alongside you.
-
 </div>
 
-<div class="gift-level gift-level--3" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="gift-n">3</span>- Range extends to **Far**. You may now affect a small group of animals simultaneously (a pack, a flock, a swarm) rather than just one - calming, understanding, or directing all of them at once costs **1 Ki**. Your Animal Companion's bond deepens automatically, free with this Level: it gains **+2** to one relevant sub-stat of your choice (Soak, Ferocity, Stamina, Potence, or Initiative).
+<img src="/docs/assets/art/ch08-animal-friendship.png" alt="A young man leans out of an open window at night and calmly reaches for the small brass key a raven holds out to him on the sill.">
 
-</div>
+**2** - Range extends to **Near**. You may now direct the animal to perform one simple task within its natural capabilities (lead you somewhere, retrieve a small object, stand guard, fetch help) in addition to calming or understanding it. Still a Normal action, no Ki. Additionally, you gain a lasting **Animal Companion**, free with this Level - no Ki or point cost - an ordinary creature of your choice, chosen at creation, that stays by your side simply because it likes you. Not summoned or magically bound; it can leave if truly mistreated or endangered, but under normal circumstances it travels and fights alongside you.
 
-<div class="gift-level gift-level--4" markdown="1">
+**3** - Range extends to **Far**. You may now affect a small group of animals simultaneously (a pack, a flock, a swarm) rather than just one - calming, understanding, or directing all of them at once costs **1 Ki**. Your Animal Companion's bond deepens automatically, free with this Level: it gains **+2** to one relevant sub-stat of your choice (Soak, Ferocity, Stamina, Potence, or Initiative).
 
-<span class="gift-n">4</span>- The affected group scales up to a full herd, swarm, or pack of any size. Your influence now extends to dangerous or exotic wildlife, not just ordinary animals - even apex predators respond to you. Group-effect Ki cost rises to **2**. Your Animal Companion gains a second **+2** to a different sub-stat, automatically, free with this Level (stacking with Level 3's bonus).
+**4** - The affected group scales up to a full herd, swarm, or pack of any size. Your influence now extends to dangerous or exotic wildlife, not just ordinary animals - even apex predators respond to you. Group-effect Ki cost rises to **2**. Your Animal Companion gains a second **+2** to a different sub-stat, automatically, free with this Level (stacking with Level 3's bonus).
 
-</div>
+**5** - Your connection extends even to legendary or mythic beasts - dragons, cryptids, spirits wearing animal shape, whatever the setting allows (GM's call on fit). Group-effect Ki cost drops back to **1**. Your Animal Companion gains a third **+2** to a sub-stat of your choice, plus one minor Boon-equivalent trait fitting the bond (GM-approved) - both automatic, free with this Level.
 
-<div class="gift-level gift-level--5" markdown="1">
+<p class="caption">Animal Friendship</p>
 
-<span class="gift-n">5</span>- Your connection extends even to legendary or mythic beasts - dragons, cryptids, spirits wearing animal shape, whatever the setting allows (GM's call on fit). Group-effect Ki cost drops back to **1**. Your Animal Companion gains a third **+2** to a sub-stat of your choice, plus one minor Boon-equivalent trait fitting the bond (GM-approved) - both automatic, free with this Level.
-
-</div>
-
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -269,6 +271,11 @@ Reading an opponent costs **1 Ki**, declared on your turn - it takes no action. 
 <div class="gift-opt gift-opt--limiter" markdown="1">
 
 - **Eyes Only**: you must be able to see them clearly. Darkness, smoke or heavy cover drops the read until you can see them again.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Rattled**: losing a **Health Level** drops your current read. Re-establishing it costs Ki again.
 - **Costly Sense**: every Ki cost of this Gift is 1 higher, at every Level.
 - **Tunnel Vision**: while you hold a read, attacks against you from anyone other than your read opponent are at Advantage.
@@ -300,11 +307,6 @@ Some people go quiet when they are hurt. You go loud. Pain doesn’t register as
 - **Red Mist** (Lesser, 3 pts): while any Fury bonus is active, you can't be Frightened or Flustered.
 - **Wrath Unbound** (Greater, 6 pts): once per Scene, spend 2 Ki: until the Scene ends, count 2 more missing Health Levels than you have for Fury, even from full health.
 - **Blood Scent** (Lesser, 3 pts): while any Fury bonus is active, you know the direction of every Bleeding creature within Far, and your attacks against Bleeding targets are at Advantage.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **Contagious Rage** (Greater, 6 pts): once per Scene, spend 1 Ki to grant one ally within Close range half your current Fury bonus (round down) as bonus dice on their own next Physical attack.
 - **Overflowing** (Greater, 6 pts): Last Stand can be triggered a second time per Scene, though the second use costs 1 Ki.
 
@@ -318,6 +320,11 @@ Some people go quiet when they are hurt. You go loud. Pain doesn’t register as
 - **Reckless Momentum**: while any Fury bonus is active, you can't voluntarily retreat or disengage from a fight you're already in.
 - **Crash**: when your Fury bonus drops back to 0 (healed past the missing-HL threshold, or the Scene ends), you're at Disadvantage on all rolls until your next Short Rest.
 - **Friend or Foe**: while any Fury bonus is active, if no enemy is in Melee with you at the start of your turn, you must move toward the nearest creature and attack it, ally or not.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Burning Blood**: while your Fury bonus is at its cap, you lose 1 Poise per round.
 - **Deaf to Reason**: while any Fury bonus is active, you can only attack, move or Grab - no Skills, items or other Gifts.
 
@@ -379,9 +386,13 @@ You can perceive distant places, objects or people without being physically pres
 
 </div>
 
-<p class="gift-section">Limiters</p>
+</div>
 
-<div class="gift-opt gift-opt--limiter" markdown="1">
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch08-clairvoyance.png" alt="A young woman kneels on the step of an open New Orleans tomb at night, gazing into a bowl of still water, a candle glowing in the crypt behind her.">
+
+**Limiters**
 
 - **Vulnerable While Projecting**: your body is left slumped and unaware of its surroundings while your sight is elsewhere - no passive Perception, Disadvantage on any roll to notice danger to your physical body.
 - **Tethered Sight**: the Gift only works on a fixed set of pre-tuned static locations - one slot per Level held in this Gift. Retargeting an existing slot to a new location requires spending a full evening or rest period retuning your sight to it. Level 4-5's follow-a-person and unknown-location capabilities never apply, since every use has to land on one of your tuned slots.
@@ -390,39 +401,19 @@ You can perceive distant places, objects or people without being physically pres
 - **Still Waters**: projecting needs a still focus (a bowl of water, a mirror, a flame) and calm. You can't project during a fight or while anyone hostile is within Near. Can't be taken with **Anchor Point**, **Quick Glance** or **Overwatch**.
 - **Symbolic Sight**: visions come as symbols. Writing, faces and numbers never come through clearly - the GM describes what you see as a metaphor, not a photograph.
 
-</div>
+**1** - Roll **Moira + Difficulty** (harder the less familiar the place) to project your sight to somewhere you've personally been before. Is a Slow action, sight only - no sound - lasting a few minutes or until broken.
 
-<div class="gift-level gift-level--1" markdown="1">
+**2** - The vision now includes sound as well as sight. You can also target a place you've only seen in detail (a photo, a vivid description) rather than having to have physically been there yourself.
 
-<span class="gift-n">1</span>- Roll **Moira + Difficulty** (harder the less familiar the place) to project your sight to somewhere you've personally been before. Is a Slow action, sight only - no sound - lasting a few minutes or until broken.
+**3** - Spend **1 Ki** to extend the vision's duration significantly, or to target a place you've never seen or visited at all, so long as you're actively searching for it with a clear intent ("show me where the stolen car went").
 
-</div>
+**4** - Your sight can now follow a specific person you've met, tracking their general location even if you don't know exactly where they are - the vision moves with them rather than staying fixed to one place.
 
-<div class="gift-level gift-level--2" markdown="1">
+**5** - You can project into a completely unknown, undescribed location by intent alone - answering an unknown ("where is the artifact hidden?") rather than needing any prior anchor. Ki cost from Level 3 drops to **0**.
 
-<span class="gift-n">2</span>- The vision now includes sound as well as sight. You can also target a place you've only seen in detail (a photo, a vivid description) rather than having to have physically been there yourself.
+<p class="caption">Clairvoyance</p>
 
-</div>
-
-<div class="gift-level gift-level--3" markdown="1">
-
-<span class="gift-n">3</span>- Spend **1 Ki** to extend the vision's duration significantly, or to target a place you've never seen or visited at all, so long as you're actively searching for it with a clear intent ("show me where the stolen car went").
-
-</div>
-
-<div class="gift-level gift-level--4" markdown="1">
-
-<span class="gift-n">4</span>- Your sight can now follow a specific person you've met, tracking their general location even if you don't know exactly where they are - the vision moves with them rather than staying fixed to one place.
-
-</div>
-
-<div class="gift-level gift-level--5" markdown="1">
-
-<span class="gift-n">5</span>- You can project into a completely unknown, undescribed location by intent alone - answering an unknown ("where is the artifact hidden?") rather than needing any prior anchor. Ki cost from Level 3 drops to **0**.
-
-</div>
-
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -529,6 +520,11 @@ If you watch someone closely enough, you can hold the thread of what makes them 
 - **Touch Copy** (Lesser, 3 pts): you can borrow by skin contact (a Grab counts) instead of watching - copying something the target hasn't shown you yet.
 - **Stored Page** (Greater, 6 pts): keep one mimicked capability on file permanently. Calling it up again costs its normal Ki but needs no watching and no roll. Replacing the stored one takes a full rest.
 - **Explained to Me** (Lesser, 3 pts): if the target has explained their power to you, or you've been hit by it, your roll to borrow it is at Advantage.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Lend the Echo** (Greater, 6 pts): spend 1 Ki and touch an ally to hand them a capability you're holding for the rest of the Scene. You lose it while they have it.
 
 </div>
@@ -619,15 +615,24 @@ The build is set once at creation, spending a points pool (below) on the build m
 - **Vulnerable to EMP**: electromagnetic effects, a Technokinesis-style intrusion, or a dedicated anti-tech weapon disable your augmentations for the rest of the Scene on a hit.
 - **Visible Hardware**: your augmentations are visible, not concealable under normal clothing - no passing as unaugmented.
 - **Maintenance Dependent**: without downtime and access to tools between sessions, GM's call whether an augmentation glitches out for the session.
+
+</div>
+
+</div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch08-size-change.png" alt="A giant young woman in a denim jacket stands beside a downtown office tower at night, her palm on the glass, looking toward a lit window where a tiny office worker sits at a desk.">
+
 - **Chrome Distance**: Too much of you is machine. Disadvantage on any roll to comfort, charm or earn the trust of someone who isn't augmented, and animals won't settle near you.
 - **Heat Venting**: Your frame overheats. After a round in which you use Reflex Booster, Overclock Surge or an Integrated Weapon, none of them work the next round while you vent.
 - **Kill Switch**: Someone else still owns your hardware - a maker, a company, a military. Once per session the GM may have them shut your augmentations off for a Scene, and they expect favours to keep it switched on.
 - **Short Circuit**: Water shorts you out. Once soaked through - submerged, hosed down, caught in a downpour - you have Disadvantage on every physical roll until you dry off, and you can never install Artificial Gills.
 - **Rejection Dose**: Your body fights the hardware. You need an immunosuppressant dose per day; miss one and you are Exhausted until you get it, and Toxin Binders never helps with it.
 
-</div>
+<p class="caption">Size Change</p>
 
-</div>
+</figure>
 
 <div class="wide" markdown="1">
 
@@ -663,6 +668,9 @@ A few options are bigger versions of a cheaper one - Myomer Fiber and Linear Fra
 | Universal Interface Port | 1 pt | A hardline jack that connects to any standard port or socket, no compatible cable or adapter needed. |
 | Climbing Servos | 1 pt | Retractable claws or grip pads in hands and feet - climb sheer surfaces at your normal Movement Rate, no roll for an ordinary climb. |
 | Silent Movement Dampeners | 1 pt | Your augmented limbs make no mechanical noise - no Stealth penalty from servo whine or joint clicks. |
+
+| Option | Cost | Effect |
+|---|---|---|
 | Thermal Regulation | 1 pt | Ignore extreme heat or cold - no Disadvantage from environmental temperature. |
 | Vehicle Link | 1 pt | Pilot or drive by direct neural link - Advantage on any roll to control a compatible vehicle. |
 | Signal Scanner | 1 pt | Spot active transmitters, bugs, taps, and cameras nearby - the room tells you who's listening. |
@@ -681,6 +689,9 @@ A few options are bigger versions of a cheaper one - Myomer Fiber and Linear Fra
 | Artificial Gills | 1 pt | Breathe water indefinitely. |
 | Radiation Shielding | 1 pt | Immune to radiation, and Advantage against any environmental hazard that works on flesh rather than force. |
 | Bio-Comp Monitor | 1 pt | Constant readout of your own condition - you know exactly how hurt, poisoned, or drugged you are, and a Comms Array broadcasts it if you go down. |
+
+| Option | Cost | Effect |
+|---|---|---|
 | Laser Rangefinder | 1 pt | Exact distance to anything you can see. Advantage on attacks at Far range and on any indirect or thrown shot. |
 | Fiber-Optic Probe | 1 pt | A camera on a flexible lead that deploys from a fingertip - see under doors, around corners, into locks. |
 | Synthskin Overlay | 1 pt | Your hardware reads as flesh to the eye, the hand, and a casual scan. Cancels the **Visible Hardware** Limiter if both are taken. |
@@ -698,6 +709,9 @@ A few options are bigger versions of a cheaper one - Myomer Fiber and Linear Fra
 | Grapple Line | 2 pts | A retractable cable launcher built into an arm - anchor and pull yourself to a point within Near range, or yank a target or object toward you. |
 | Nanite Medkit | 2 pts | A self-contained injector loaded with one dose of field-medicine nanites - once per Scene, stabilize yourself or an adjacent ally from dying, no roll. |
 | Smartlink | 2 pts | A weapon interface - add **one bonus die** to attacks with any firearm wired to you. Someone else firing it gets nothing. |
+
+| Option | Cost | Effect |
+|---|---|---|
 | Pain Editor | 2 pts | Wound Disadvantage from missing Health Levels doesn't apply to you, and torture, agony effects, and pain-based intimidation simply don't land. |
 | Motion Sensor | 2 pts | Detect anything moving within Near range, through darkness, smoke, or a single wall. |
 | Multi-Optic Cluster | 2 pts | Every Sensory Suite upgrade at once, in one eye - darkness, magnification, filtering, and thermal. Replaces Sensory Suite. |
@@ -811,11 +825,6 @@ As with any Mental attack, additional Ki Infusion (1 Ki per die) can push indivi
 - **Mass Command** (Greater, 6 pts): spend 1 Ki per extra target to issue one command to everyone you can meet eyes with within Near. Roll once and check the dice against each target's Psyche separately.
 - **Eyes of the Master** (Lesser, 3 pts): you always know the direction and rough distance to anyone currently carrying out a command of yours.
 - **Iron Crown** (Lesser, 3 pts): your will is hard to take: rolls to control, command or read your mind are at Disadvantage against you.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **False Memory of Consent** (Lesser, 3 pts): the target has no memory of being commanded - the compliance feels, to them, like it was their own idea.
 - **Standing Order** (Greater, 6 pts): a delayed/triggered command (Level 3+) can be reset and reused against the same target without needing to re-establish eye contact and pay the Ki cost again, so long as the original condition hasn't yet fired.
 
@@ -827,6 +836,11 @@ As with any Mental attack, additional Ki Infusion (1 Ki per die) can push indivi
 
 - **One Word, Always**: commands never advance past Level 1's single-word simplicity, regardless of Gift Level bought - Level 2's sentence/complexity upgrade never applies.
 - **Fragile Hold**: any command that would cause the target visible distress or conflict with their core values ends immediately and can't be reattempted against them for a full Day.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Marked Predator**: anyone who succeeds a Psyche roll against you afterward instinctively recognizes you as a Domination user on sight, permanently, whether or not they were ever a target.
 - **Spoken Aloud**: commands must be spoken and heard. A target who can't hear you ignores them, and everyone nearby hears exactly what you ordered.
 - **Backlash**: when no die connects, you lose 1 Sanity - the refusal bounces back into your own head.
@@ -880,9 +894,9 @@ Even when there is no one around, you are not alone. You have a swarm of small m
 **Drone Chassis** (every deployed drone, regardless of type): **Soak** 1 · **Defense** 5 · **Health Levels** 2 · **Movement Rate** matches your own · **Output Rating** 2, rising with your Gift Level. No Skills or Gifts of its own. Acts immediately after you in the turn order, taking a Fast or Normal action each round (never Slow).
 
 **Drone Types** (chosen per drone, reconfigurable per the Level 1 rule):
-
 1. **Combat**: mounted weapon. Attack dice equal to its Output Rating, capped at **5** so a drone never outguns the heaviest ordinary weapon a person can carry, resolved per-die vs. the target’s Soak, Presence, or Psyche as fits the attack. The **Jack In** bonus ignores that cap - it is the only thing that does, and it costs you your body to use.
 2. **Healing**: as its action, touch a willing target within Melee range and restore Health Levels equal to half its Output Rating, round up.
+
 3. **Shielding**: as its action, project a barrier over one ally within Melee range, granting them Soak equal to its Output Rating until the start of your next turn (stacks with their own Soak).
 4. **Remote Operation**: as its action, route one roll through the drone instead of acting in person - make a Skill check or device interaction as if you were standing where it is, using your own stats.
 5. **Surveillance**: while active, automatically know the number and rough position of hostile creatures within Near range, no roll - everyone on your side gains Advantage on Perception rolls to spot ambushes there.
@@ -902,6 +916,11 @@ Even when there is no one around, you are not alone. You have a swarm of small m
 - **Emergency Eject** (Greater, 6 pts): if your jacked-in drone is destroyed, spend 1 Ki to disengage cleanly instead of the normal disorientation (Disadvantage on your next roll).
 - **Combination Protocol** (Greater, 6 pts): As a Normal action, lock every deployed drone together into one large drone: Soak 2, Health Levels equal to the parts' current Health Levels +2, and once per round it may use one type ability of any drone that went into it at your Output Rating +1 (the Combat cap of 5 still applies unless you Jack In). Separating is a Normal action, with damage split as evenly as possible.
 - **Crossfire** (Lesser, 3 pts): When two or more Combat drones attack the same target in one round, that target is Off Balance until the start of its next turn - there is no angle left to cover.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Remote Feeds** (Lesser, 3 pts): See and hear through any deployed drone without Jacking In. Switching feeds is a Fast action, and your body stays yours, though you have Disadvantage on your own Perception while watching another feed.
 - **Payload** (Lesser, 3 pts): Spend 1 Ki as a Fast action to detonate one drone: it rolls its Output Rating in dice (capped at 5) against the Soak of everything within Melee range of it, then it is destroyed.
 - **Intercept Protocol** (Lesser, 3 pts): Once per round, when an ally within Melee range of one of your drones is attacked, the drone throws itself in the way and the attack resolves against the drone instead.
@@ -992,6 +1011,11 @@ One of you is just a start. You can split yourself into copies. The copies have 
 
 - **Shared Pain**: whenever a clone pops, you take 1 unsoakable Health Level and are at Disadvantage on your next roll.
 - **Slow Split**: creating a clone is a Slow action instead of instantaneous, at every Level.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **One Mind**: clones can't act independently - every clone takes the exact same action you do, on your turn, mirrored rather than directed separately.
 - **Severed Reach**: you must physically touch a clone to reabsorb it early and gain its memories - the Gift's normal instant, no-action remote dismissal doesn't apply.
 - **Memory Flood**: whenever two or more clones end in the same round, the returning memories hit at once and you are Distracted until the end of your next turn.
@@ -1052,6 +1076,11 @@ Activating the aura is a Slow action. **Maintaining it requires a Gift Check eve
 
 - **Environmental Surge** (Lesser, 3 pts): +1 Ki. For one round, the Level 4 environmental effect pushes out one Range Band further than normal.
 - **Elemental Weapon** (Lesser, 3 pts): imbue a held weapon with your aura's element - it deals your current contact damage type alongside its own, no extra Ki cost.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Elemental Burst** (Greater, 6 pts): +1 Ki, once per activation. Pulse the aura outward - everyone within your current trigger range (whatever Melee/Close/Near your Level currently reaches) takes your contact damage simultaneously, not just someone who happens to touch or strike you.
 - **Quick Kindle** (Lesser, 3 pts): activating the aura is a Fast action instead of Slow.
 - **Banked Embers** (Lesser, 3 pts): you may hold the aura inward: invisible and dealing no contact damage, but still removing dice from attacks of your element. Flaring it to full is a Fast action. Can't be taken with **Visible Aura**.
@@ -1141,6 +1170,11 @@ This Gift never deals direct damage, at any Level.
 <div class="gift-opt gift-opt--limiter" markdown="1">
 
 - **Single Sense Domain**: your effects only ever manifest through one sense at a time (sight-only, sound-only, etc.) - Level 1's "full sensory picture" never applies.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Elemental Purity**: you can only manipulate a literal instance of your element already present in the scene (no darkness in broad daylight, no fire without an existing spark) - GM's call on availability.
 - **Costly Merge**: the Level 5 merge always costs 1 Ki to trigger, never free.
 - **Conducted**: every effect needs both hands free and broad, visible gestures; while Grabbed or holding anything, the Gift doesn't work.
@@ -1289,6 +1323,11 @@ As with any Social attack, additional Ki Infusion (1 Ki per die) can push indivi
 
 - **Must Be Seen**: the target has to actually see you, not just hear you - kills any voice-only or audio-only use.
 - **Single Target Only**: the Level 2+ multi-target/crowd expansion never applies, regardless of Level bought - always resolves against one target.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Fades Fast**: the lock still lasts the full Scene, but only while you actively concentrate on maintaining it - losing focus (Distracted, taking an unrelated Slow action, or similar) ends it immediately instead of it lingering passively.
 - **Feel It First**: you can only project an emotion you honestly feel; while you're Frightened or Flustered the Gift won't activate at all.
 - **They Remember**: everyone you affect knows afterward that something was done to them; once the Scene ends you're at Disadvantage on Social rolls against anyone you've locked.
@@ -1346,6 +1385,11 @@ Gravity is a mere suggestion for you. You can fly somehow. Whether you manipulat
 - **Dive Bomb** (Lesser, 3 pts): spend 1 Ki to slam into a target from the air - Potence dice vs. their Soak, Close range only.
 - **Sonic Boom** (Greater, 6 pts): 1 Ki. Everyone at Close range along your flight path takes 2d10 vs Soak and is knocked Prone if any die connects. Usable any time you move at flying speed, no cap on uses beyond the Ki cost itself.
 - **Sky Perch** (Lesser, 3 pts): on a turn you hover without moving, your ranged attacks against grounded targets have Advantage.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Last-Instant Catch** (Lesser, 3 pts): once per round, spend 1 Ki to move your full flying Movement Rate outside your turn to catch a falling or thrown person or object.
 - **Downdraft** (Lesser, 3 pts): spend 1 Ki as a Normal action while airborne: everyone at Close range below you is Off Balance, and smoke, gas or loose debris there is blown clear.
 - **Barrel Roll** (Greater, 6 pts): when you pay the Level 3 juke, its Advantage applies to every attack against you until your next turn, not just the one.
@@ -1497,6 +1541,11 @@ Tinfoil, bubble gum, baling wire, a pile of junk and a workbench are all you nee
 - **Stockpile** (Lesser, 3 pts): during downtime, pre-build up to 2 gadgets ahead of time to carry with you, ready to use later without spending build time in the moment.
 - **Salvage Loop** (Lesser, 3 pts): when a gadget you built breaks or is destroyed, gain Advantage on your next Gadgeteer roll.
 - **Overclock** (Greater, 6 pts): spend an extra 1 Ki when building a gadget to push it one function or damage/defense tier beyond what your Level normally allows. That gadget breaks after a single use, win or lose.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Trusty Contraption** (Lesser, 3 pts): one named gadget of yours never exhausts its purpose; if it breaks, repairing it is a Fast action, no roll.
 - **Field Repair** (Lesser, 3 pts): roll Air + Difficulty as a Normal action to get a broken device, vehicle or piece of armor working again for the rest of the Scene.
 - **Booby Trap** (Lesser, 3 pts): a combat gadget may be set as a trap; it triggers on the first person to come within Melee range of it, who is Surprised against it.
@@ -1602,25 +1651,21 @@ You cannot run away from the consequences of your actions, but you can make them
 
 </div>
 
-<div class="gift-level gift-level--3" markdown="1">
-
-<span class="gift-n">3</span>- Delay something looming over the whole scene (a curse taking hold, a countdown to disaster) for the rest of the **Scene**. Ki cost rises to **3**.
-
 </div>
 
-<div class="gift-level gift-level--4" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="gift-n">4</span>- Delay something major and lasting (an injury that should be crippling, a deadline with real stakes) for a full **Day**. Ki cost rises to **4**.
+<img src="/docs/assets/art/ch08-cybernetics.png" alt="A cyber-doctor wearing a jeweller's loupe works with a fine screwdriver on the opened cybernetic forearm of a young patient in a hoodie, in a lamp-lit back-room clinic.">
 
-</div>
+**3** - Delay something looming over the whole scene (a curse taking hold, a countdown to disaster) for the rest of the **Scene**. Ki cost rises to **3**.
 
-<div class="gift-level gift-level--5" markdown="1">
+**4** - Delay something major and lasting (an injury that should be crippling, a deadline with real stakes) for a full **Day**. Ki cost rises to **4**.
 
-<span class="gift-n">5</span>- Hold off almost anything for up to a **Month**, so long as you renew the effect with another 1 Ki before it lapses. Ki cost for the initial delay rises to **5**.
+**5** - Hold off almost anything for up to a **Month**, so long as you renew the effect with another 1 Ki before it lapses. Ki cost for the initial delay rises to **5**.
 
-</div>
+<p class="caption">Cybernetics</p>
 
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -1663,6 +1708,11 @@ Additionally, given dedicated care each Day, you can heal away a Physical scar e
 - **Patient Pays**: every use of this Gift leaves its target Exhausted until the end of the Scene; the body pays for its own repair.
 - **Laying On of Hands**: every use needs bare-skin touch, at every Level. Level 3's range extension to Close never applies.
 - **Must Understand the Wound**: any cure (poison, disease, curse or condition, not a restored Health Level) needs a successful Gift Check on top of its Ki cost. On a failure the cure doesn't take and the Ki is spent anyway.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Healer's Fatigue**: the third time you use this Gift in a Scene, and every use after, you become Exhausted until you rest.
 
 </div>
@@ -1787,15 +1837,15 @@ What happens when an irresistible force meets an immovable object? When you fina
 
 - **Rooted Strike** (Lesser, 3 pts): when a forcing attempt against you fails, spend 1 Ki to counter-shove the attacker by half your Movement Rate.
 - **Planted** (Lesser, 3 pts): while you haven't moved this Round, you can't be made Off Balance or knocked Prone.
-- **Living Wall** (Lesser, 3 pts): standing in a doorway, corridor or gap, you block it outright: no one can slip past or around you without first moving you.
-- **Dead Weight** (Lesser, 3 pts): no one can drag or carry you against your will, and anyone you've Grabbed can't pull free by moving you; they have to break your hold.
-- **Stored Impact** (Greater, 6 pts): when you resist a forcing attempt, spend 1 Ki to store the blow. Once before the Scene ends, release it: your next Potence roll or melee attack is at Advantage and a hit knocks the target Prone.
-- **Unmoved Mind** (Greater, 6 pts): your footing reaches your will: Advantage against any effect that would make you move or flee against your will, including Frightened, commands and compulsions.
 
 </div>
 
 <div class="gift-opt gift-opt--adder" markdown="1">
 
+- **Living Wall** (Lesser, 3 pts): standing in a doorway, corridor or gap, you block it outright: no one can slip past or around you without first moving you.
+- **Dead Weight** (Lesser, 3 pts): no one can drag or carry you against your will, and anyone you've Grabbed can't pull free by moving you; they have to break your hold.
+- **Stored Impact** (Greater, 6 pts): when you resist a forcing attempt, spend 1 Ki to store the blow. Once before the Scene ends, release it: your next Potence roll or melee attack is at Advantage and a hit knocks the target Prone.
+- **Unmoved Mind** (Greater, 6 pts): your footing reaches your will: Advantage against any effect that would make you move or flee against your will, including Frightened, commands and compulsions.
 - **Grounding Field** (Lesser, 3 pts): as a Fast action, spend 1 Ki to extend your current Level's resistance to one touched ally for the rest of the Round.
 - **Unbreakable Line** (Greater, 6 pts): once per Scene, when an ally within Melee range would be forcibly moved, spend 1 Ki to intercept the effect. It targets you instead, resolved against your own resistance.
 
@@ -1883,11 +1933,6 @@ While phased, you’re also undetectable by ordinary senses, sight, sound, and t
 - **Naked Passage**: your clothes and gear don't phase with you. Anything worn or held drops, or stays behind on the near side of the wall.
 - **Phase-Struck**: Gifts and supernatural attacks ignore your phasing entirely, and hit you at Advantage while you're phased.
 - **Unanchored**: while fully phased you sink: you must spend a Fast action per Round to stay on your feet, or drop through the floor to the level below.
-
-</div>
-
-<div class="gift-opt gift-opt--limiter" markdown="1">
-
 - **Residual Static**: while phased, you're still visible as a faint shimmer or outline. You're never undetectable.
 - **No Passengers**: Level 5's extend-to-another-person clause never applies.
 
@@ -2084,14 +2129,19 @@ After you mark your target, the hunt runs itself. A part of your consciousness a
 - **First Blood** (Greater, 6 pts): the first successful hit against a marked target each encounter deals one extra damage die.
 - **Blood Token** (Lesser, 3 pts): you can mark someone you can't see while holding a piece of them: hair, blood, or something they've worn for a Day or more.
 - **Chosen Prey** (Lesser, 3 pts): pick one kind of quarry at creation (a species, a faction, a kind of creature). Marking one of them costs no Ki.
-- **Dread of the Hunted** (Lesser, 3 pts): your quarry knows they're marked. When they start their turn within Near of you, they roll Moira + Difficulty or are Frightened of you until their next turn.
-- **No Escape** (Greater, 6 pts): once per Round, when your marked target moves away from you, spend 1 Ki as a reaction to move up to your Movement Rate after them, outside your turn.
 
 </div>
 
-<p class="gift-section">Limiters</p>
+</div>
 
-<div class="gift-opt gift-opt--limiter" markdown="1">
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch08-necromancy.png" alt="In a moonlit New Orleans cemetery, an old man with a cane argues face to face with a translucent glowing spirit sitting on an open tomb.">
+
+- **Dread of the Hunted** (Lesser, 3 pts): your quarry knows they're marked. When they start their turn within Near of you, they roll Moira + Difficulty or are Frightened of you until their next turn.
+- **No Escape** (Greater, 6 pts): once per Round, when your marked target moves away from you, spend 1 Ki as a reaction to move up to your Movement Rate after them, outside your turn.
+
+**Limiters**
 
 - **One Target Only**: you can only ever have one active mark at a time. Marking a new target instantly releases the old one.
 - **Visible Focus**: your intense focus on the marked target is obvious to onlookers. Disadvantage on Stealth or Deception rolls made against anyone aware you have a mark active.
@@ -2101,39 +2151,19 @@ After you mark your target, the hunt runs itself. A part of your consciousness a
 - **Obsession**: while your quarry is in the Scene, you're at Disadvantage on any roll not aimed at them.
 - **Waking Watch**: the mark only holds while you're awake. Sleep or unconsciousness ends it, Level 4's permanence included.
 
-</div>
+**1** - Spend **1 Ki** to mark a target you can currently see. For as long as the mark lasts (a Scene, renewable), you always know their rough direction and gain **Advantage** on any roll made to track or locate them specifically.
 
-<div class="gift-level gift-level--1" markdown="1">
+**2** - Gain **Advantage** on any roll made directly against your marked target: an attack, a contested Skill use, anything aimed at them specifically.
 
-<span class="gift-n">1</span>- Spend **1 Ki** to mark a target you can currently see. For as long as the mark lasts (a Scene, renewable), you always know their rough direction and gain **Advantage** on any roll made to track or locate them specifically.
+**3** - Your marked target's attempts to hide, disguise themselves, or evade you specifically are at **Disadvantage**. You also gain Advantage to avoid being Surprised by them.
 
-</div>
+**4** - The mark no longer needs renewing: it holds until the target is dealt with or you choose to release it, not just for a Scene.
 
-<div class="gift-level gift-level--2" markdown="1">
+**5** - Spend **1 Ki** to pinpoint your marked target's exact location right now, regardless of concealment, Stealth, Invisibility, or other means of hiding (short of a Gift specifically built to counter this, GM's call).
 
-<span class="gift-n">2</span>- Gain **Advantage** on any roll made directly against your marked target: an attack, a contested Skill use, anything aimed at them specifically.
+<p class="caption">Necromancy</p>
 
-</div>
-
-<div class="gift-level gift-level--3" markdown="1">
-
-<span class="gift-n">3</span>- Your marked target's attempts to hide, disguise themselves, or evade you specifically are at **Disadvantage**. You also gain Advantage to avoid being Surprised by them.
-
-</div>
-
-<div class="gift-level gift-level--4" markdown="1">
-
-<span class="gift-n">4</span>- The mark no longer needs renewing: it holds until the target is dealt with or you choose to release it, not just for a Scene.
-
-</div>
-
-<div class="gift-level gift-level--5" markdown="1">
-
-<span class="gift-n">5</span>- Spend **1 Ki** to pinpoint your marked target's exact location right now, regardless of concealment, Stealth, Invisibility, or other means of hiding (short of a Gift specifically built to counter this, GM's call).
-
-</div>
-
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -2230,6 +2260,11 @@ Memories are stories that your mind whispers to itself. You’ve learned how to 
 - **Buried Deep** (Lesser, 3 pts): spend 1 Ki to bury one of your own memories. Telepathy, interrogation and other Gifts can't reach it until you choose to dig it back up.
 - **Sleeper Trigger** (Greater, 6 pts): an implanted memory (Level 2+) can stay dormant until a trigger you set - a phrase, a place, a face - then surfaces all at once as though just recalled. Requires Level 2.
 - **Forgotten Craft** (Greater, 6 pts): a connecting die can make the target forget how to use one Skill until the end of the Scene; they roll it as Untrained.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Taking the Edge Off** (Lesser, 3 pts): with one session each Week, rework the memory behind a Mental scar until it stops biting, in **Weeks equal to how far below 0 their Sanity went**. They keep the memory; it only stops hurting. Works on you as well as on someone else. Requires Level 3.
 
 </div>
@@ -2304,15 +2339,15 @@ Chosen once, at creation, purely cosmetic: the form your raised dead take (bone 
 - **Soul Sight** (Lesser, 3 pts): You see souls. At a glance you know whether someone within Near range is alive, dead, raised, possessed or Gifted, and roughly how many Health Levels they have left.
 - **Standing Call** (Lesser, 3 pts):  One soul from your roster can stay with you between Scenes as a ghost only you can see and hear. It can't act or touch anything, but it talks, remembers, and scouts up to Near range from you. Requires **Roll Call**.
 - **Phylactery** (Greater, 6 pts): Your soul is hidden in a vessel you made. When you would die, you instead return at 1 Health Level next Scene, within reach of the vessel, and the vessel is spent. Making a new one takes a week of downtime, and if an enemy finds and breaks it first, you get nothing.
+- **Reinforced Bones** (Lesser, 3 pts): your thralls' Health Levels rise by 1 each, at every Level.
+- **Smart Thralls** (Lesser, 3 pts): your thralls understand commands at roughly the level a well-trained dog does - a short sequence, a simple condition, one target picked out of a group. They still have no judgement and no initiative, and do nothing you did not tell them to do.
+- **Bone Armory** (Greater, 6 pts): your thralls rise already armed, bone drawn out into blades, spurs or hooked talons. Each thrall's Attack rises by **1 die** at every Level.
+- **Skilled Thralls** (Greater, 6 pts): when you Raise the Dead you may raise **Greater Thralls** instead - **half your usual number, rounded up**. Decided each time you summon, not fixed at creation. Each has Soak **2**, Defense 5, Health Levels **3**, your Movement Rate, and a **Command Rating** equal to your **Gift Level + 1**, used as its Attribute on any roll it makes. Each holds one Skill of your choice at **Tier 2 (Trained)**, rising to **Tier 3 (Adept)** at Gift Level 3 and **Tier 4 (Expert)** at Gift Level 5, and can carry and use one weapon or tool, rolling that weapon's Damage rating in place of its natural attack, up to a maximum of **one die more than a thrall's Attack at your current Level**. They are no smarter than any other thrall. One mode applies per summoning: an ordinary batch, Greater Thralls, or - with Risen Gifted - a single Gifted Thrall.
 
 </div>
 
 <div class="gift-opt gift-opt--adder" markdown="1">
 
-- **Reinforced Bones** (Lesser, 3 pts): your thralls' Health Levels rise by 1 each, at every Level.
-- **Smart Thralls** (Lesser, 3 pts): your thralls understand commands at roughly the level a well-trained dog does - a short sequence, a simple condition, one target picked out of a group. They still have no judgement and no initiative, and do nothing you did not tell them to do.
-- **Bone Armory** (Greater, 6 pts): your thralls rise already armed, bone drawn out into blades, spurs or hooked talons. Each thrall's Attack rises by **1 die** at every Level.
-- **Skilled Thralls** (Greater, 6 pts): when you Raise the Dead you may raise **Greater Thralls** instead - **half your usual number, rounded up**. Decided each time you summon, not fixed at creation. Each has Soak **2**, Defense 5, Health Levels **3**, your Movement Rate, and a **Command Rating** equal to your **Gift Level + 1**, used as its Attribute on any roll it makes. Each holds one Skill of your choice at **Tier 2 (Trained)**, rising to **Tier 3 (Adept)** at Gift Level 3 and **Tier 4 (Expert)** at Gift Level 5, and can carry and use one weapon or tool, rolling that weapon's Damage rating in place of its natural attack, up to a maximum of **one die more than a thrall's Attack at your current Level**. They are no smarter than any other thrall. One mode applies per summoning: an ordinary batch, Greater Thralls, or - with Risen Gifted - a single Gifted Thrall.
 - **Risen Gifted** (Greater, 6 pts): you may raise **one** Gifted Thrall in place of your whole batch, decided each time you summon. It must come from the remains of someone who actually held a Gift in life - the GM decides what you have to work with. Soak 2, Defense 5, Health Levels 4, your Movement Rate, Attack as a normal thrall. It carries **one** of that person's Gifts, operating at a Level equal to **half your Necromancy Level, rounded up**. It has no Ki of its own: every Ki cost the Gift incurs comes out of **your** pool, and any roll the Gift calls for uses **your** Attributes and Skills. It is no smarter than any other thrall - it will use the Gift on the thing you point it at and in no other way, and a Gift needing judgement, conversation or a plan (GM's call) does not function through it.
 - **Hungry Grave** (Greater, 6 pts): whenever a thrall you command is destroyed, spend 1 Ki to raise a replacement immediately as a Fast action, instead of waiting for your next Slow action.
 - **Bonecrafter** (Greater, 6 pts): as a Normal action, meld every thrall you currently command into a single, larger creature - a bone giant, a mass of fused corpses, whatever form you choose. Its Health Levels equal the sum of the merged thralls' current Health Levels **+3**; its Attack still uses the same dice rating an individual thrall has at your current Gift Level (Soak and Defense unchanged). It counts as one creature taking one action in the turn order, replacing every merged thrall until it's destroyed - raise a fresh batch of thralls normally afterward.
@@ -2333,6 +2368,11 @@ Chosen once, at creation, purely cosmetic: the form your raised dead take (bone 
 - **Blood Price**: Raise the Dead costs 1 Health Level as well as the Ki - the dead rise on your own life.
 - **Fresh Dead Only**: You can only raise remains that died within the last day - no old bones, no graveyards, no week-old battlefields.
 - **Hallowed Ground**: Salt, consecrated ground and sunlight break your hold: thralls can't cross a line of salt or enter hallowed ground, and in direct sunlight every thrall and Roll Call soul has Disadvantage on every roll.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Mark of the Grave**: Death shows on you - cold skin, a grave smell, animals shying away. Disadvantage on any roll to win over the living who get close enough to notice, and anyone who knows the signs knows what you are.
 
 </div>
@@ -2388,6 +2428,11 @@ A deal is a deal. Your word is as good as a bond. In fact - it is a bond. Someth
 - **Blood Price** (Greater, 6 pts): breaking a bound oath costs the oathbreaker **1 Sanity level**, on top of everything else.
 - **Binding Vow** (Greater, 6 pts): spend 1 Ki to swear a vow on yourself aloud, naming one foe and one restriction that will cost you this Scene (no weapons, no retreat, no Ki Infusion). While you keep it, every roll you make against that foe is at Advantage. Break it and you suffer the oathbreaker's penalty of your own Level.
 - **Kept Faith** (Lesser, 3 pts): anyone acting to fulfil an oath you bound, you included, has Advantage on the roll that directly fulfils it, once per Scene per oath.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Forfeit Clause** (Lesser, 3 pts): when you bind an oath, name a simple forfeit (hand over an item they carry, leave the area, tell the truth about one thing). Whoever breaks the oath pays it as their very next action.
 - **Brand of the Forsworn** (Lesser, 3 pts): anyone who breaks an oath you bound carries a mark any onlooker can sense is wrong; they're at Disadvantage on every Social roll to be trusted until they make amends (GM's call on what counts).
 - **Oathbreaker's Due** (Greater, 6 pts): anyone who breaks an oath you bound is Frightened of you for the rest of the Day and cannot willingly move closer to you.
@@ -2482,6 +2527,11 @@ Unarmed fighting lives here. None of the weapon Skills covers fists and feet - t
 - **Wind-Up**: attacking with it is always a Normal action, never a Fast one, whatever else would otherwise allow it.
 - **Takes a Toll**: once you are below half your Health Levels, each use costs 1 unsoakable Health Level.
 - **Only in Anger**: unusable in any round you haven't already been attacked in, or in a fight you started.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Nothing Else in Hand**: usable only while your hands hold nothing else - no shield, torch, gun or ally's hand.
 - **Bruised Knuckles**: every attack also rolls 1 die against your own Soak; a connecting die costs you a Health Level.
 - **Tunnel Vision**: once you attack a target with this Gift, you cannot attack anyone else with it until that target drops or leaves Melee range.
@@ -2549,6 +2599,15 @@ You don’t disappear. You don’t need to. People just overlook you. Eyes pass 
 <div class="gift-opt gift-opt--limiter" markdown="1">
 
 - **Breaks on Contact**: any direct physical interaction (a touch, a handshake, being bumped into) instantly ends the effect for that Scene.
+
+</div>
+
+</div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch08-threadspace.png" alt="On a bridge at night, a young woman reaches into a dark rift she has opened in the air, its edges fraying into glowing silver threads.">
+
 - **No Recordings**: the effect doesn't fool cameras, recordings, or other non-living observation - only living memory and attention.
 - **Loud Undoes It**: raising your voice, running, or otherwise drawing deliberate attention immediately breaks the effect.
 - **Gifted See True**: anyone who holds a Gift of their own ignores the effect completely.
@@ -2557,39 +2616,19 @@ You don’t disappear. You don’t need to. People just overlook you. Eyes pass 
 - **Always On**: the effect never stops. There is nothing to activate and no Gift Check to make; it is simply how people see you, including when you'd rather be seen. Can't be taken with **Can't Turn It Off**.
 - **No Targeting**: the effect works on everyone who can see you, friend and stranger alike - you can't choose who it touches, and you can't leave anyone out.
 
-</div>
+**1** - Activating is a Fast action and triggers a **Gift Check** - success free, failure costs 1 Ki, the effect happens either way. **You decide who it works on: anyone, everyone, or everyone but the people you name. You can change your mind as a Fast action.** For the rest of the Scene, anyone it's working on who isn't already actively focused on you must beat a **Perception + Difficulty** roll to notice what you're doing, and even on a success, they're at **Disadvantage** recalling details about you afterward.
 
-<div class="gift-level gift-level--1" markdown="1">
+**2** - Anyone who briefly loses sight of you (you leave a room, turn a corner, get lost in a crowd) forgets they saw you at all within a few minutes, unless something jogs their memory.
 
-<span class="gift-n">1</span>- Activating is a Fast action and triggers a **Gift Check** - success free, failure costs 1 Ki, the effect happens either way. **You decide who it works on: anyone, everyone, or everyone but the people you name. You can change your mind as a Fast action.** For the rest of the Scene, anyone it's working on who isn't already actively focused on you must beat a **Perception + Difficulty** roll to notice what you're doing, and even on a success, they're at **Disadvantage** recalling details about you afterward.
+**3** - The effect now holds even mid-conversation - if you go quiet or step back, people naturally lose their conversational thread about you and move on, without it feeling unnatural to them.
 
-</div>
+**4** - You may extend the effect to one other person you're touching, bringing them into your own obscurity for as long as contact holds.
 
-<div class="gift-level gift-level--2" markdown="1">
+**5** - Once per Scene, spend **1 Ki** to retroactively erase yourself from the last few minutes of everyone present's memory - as far as they can recall, you were never part of what just happened.
 
-<span class="gift-n">2</span>- Anyone who briefly loses sight of you (you leave a room, turn a corner, get lost in a crowd) forgets they saw you at all within a few minutes, unless something jogs their memory.
+<p class="caption">Threadspace</p>
 
-</div>
-
-<div class="gift-level gift-level--3" markdown="1">
-
-<span class="gift-n">3</span>- The effect now holds even mid-conversation - if you go quiet or step back, people naturally lose their conversational thread about you and move on, without it feeling unnatural to them.
-
-</div>
-
-<div class="gift-level gift-level--4" markdown="1">
-
-<span class="gift-n">4</span>- You may extend the effect to one other person you're touching, bringing them into your own obscurity for as long as contact holds.
-
-</div>
-
-<div class="gift-level gift-level--5" markdown="1">
-
-<span class="gift-n">5</span>- Once per Scene, spend **1 Ki** to retroactively erase yourself from the last few minutes of everyone present's memory - as far as they can recall, you were never part of what just happened.
-
-</div>
-
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -2634,37 +2673,25 @@ As with any Mental attack, additional Ki Infusion (1 Ki per die) can push indivi
 
 </div>
 
-<div class="gift-level gift-level--1" markdown="1">
-
-<span class="gift-n">1</span>- Requires touch. Spend **1 Ki** and roll **1 + half your Psyche** dice per-die against the target's Psyche wall - a connecting die lets you possess their body for the rest of the scene. Your own body goes limp and undefended while you're away.
-
 </div>
 
-<div class="gift-level gift-level--2" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="gift-n">2</span>- Dice rise to **2 + half your Psyche**. Touch is no longer required - possession can be attempted at **Close range**.
+<img src="/docs/assets/art/ch08-possession.png" alt="A towering woman in a red gown looks down from the dark, silver threads glowing from her fingertips to a small man dancing like a marionette in a spotlight.">
 
-</div>
+**1** - Requires touch. Spend **1 Ki** and roll **1 + half your Psyche** dice per-die against the target's Psyche wall - a connecting die lets you possess their body for the rest of the scene. Your own body goes limp and undefended while you're away.
 
-<div class="gift-level gift-level--3" markdown="1">
+**2** - Dice rise to **2 + half your Psyche**. Touch is no longer required - possession can be attempted at **Close range**.
 
-<span class="gift-n">3</span>- Dice rise to **3 + half your Psyche**. Range extends to **Near**. Possession duration becomes indefinite - lasting until you choose to return or are forcibly expelled, not capped at a scene.
+**3** - Dice rise to **3 + half your Psyche**. Range extends to **Near**. Possession duration becomes indefinite - lasting until you choose to return or are forcibly expelled, not capped at a scene.
 
-</div>
+**4** - Dice rise to **4 + half your Psyche**. Range extends to **Far**. While possessing, you gain full access to the host's Skills, Boons, and other Gifts, using their body's full capability as your own.
 
-<div class="gift-level gift-level--4" markdown="1">
+**5** - Dice rise to **5 + half your Psyche**. You may possess a new target instantly, snapping from one host directly into another without returning to your own body first, so long as you can make eye contact with the new target.
 
-<span class="gift-n">4</span>- Dice rise to **4 + half your Psyche**. Range extends to **Far**. While possessing, you gain full access to the host's Skills, Boons, and other Gifts, using their body's full capability as your own.
+<p class="caption">Possession</p>
 
-</div>
-
-<div class="gift-level gift-level--5" markdown="1">
-
-<span class="gift-n">5</span>- Dice rise to **5 + half your Psyche**. You may possess a new target instantly, snapping from one host directly into another without returning to your own body first, so long as you can make eye contact with the new target.
-
-</div>
-
-</div>
+</figure>
 
 <div class="gift" markdown="1">
 
@@ -2758,11 +2785,6 @@ Ki Infusion still applies on top, same as any Social attack.
 - **Enforcer's Edge** (Lesser, 3 pts): your rolls against someone who broke one of your rules this round or last are at Advantage.
 - **Fair Terms** (Lesser, 3 pts): if you bind yourself to the same rule as the target, the to-hit roll (Levels 1-3) is at Advantage. Can't be taken with **Reciprocal Bond**.
 - **Amendment** (Lesser, 3 pts): spend 1 Ki as a Fast action to swap one rule on a bound target for a new one, no new roll.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **Zealous Enforcement** (Greater, 6 pts): bound targets don't just want the rule followed - they actively intervene, verbally or physically, to stop anyone else from breaking it.
 
 </div>
@@ -2842,15 +2864,15 @@ You don’t need your hands to lift, throw, pin or crush anything within reach o
 <div class="gift-opt gift-opt--limiter" markdown="1">
 
 - **Line of Sight Only**: you must maintain unbroken line of sight to whatever you're gripping. The effect ends instantly if that's blocked.
-- **Guiding Hand**: you must point or gesture at what you grip. While Grabbed, or with both hands full or bound, the Gift doesn't work.
-- **Pounding Head**: after your second use in a Scene, each further use leaves you Distracted until the end of your next turn.
-- **Objects Only**: you can never grip, move or crush a living being. Level 4's person grip never applies. Can't be taken with **Push**.
-- **Temper Surge**: when you lose a Health Level, anything you're gripping is flung in a random direction (GM's call).
 
 </div>
 
 <div class="gift-opt gift-opt--limiter" markdown="1">
 
+- **Guiding Hand**: you must point or gesture at what you grip. While Grabbed, or with both hands full or bound, the Gift doesn't work.
+- **Pounding Head**: after your second use in a Scene, each further use leaves you Distracted until the end of your next turn.
+- **Objects Only**: you can never grip, move or crush a living being. Level 4's person grip never applies. Can't be taken with **Push**.
+- **Temper Surge**: when you lose a Health Level, anything you're gripping is flung in a random direction (GM's call).
 - **One at a Time**: Level 4's multi-object grip never applies. You're limited to one object or person at a time, regardless of Level.
 - **Backlash**: if a contested Potence attempt against a person fails, you're at Disadvantage on all rolls for your next turn.
 
@@ -2908,6 +2930,11 @@ Objects have a memory. A sword remembers who used it. A ring recalls the years i
 - **Emotional Resonance** (Lesser, 3 pts): once per Scene, ask specifically about the emotional state of whoever last handled the object, getting a clear answer even at Level 1's flash tier.
 - **Chain Reading** (Greater, 6 pts): read a second object that was in contact with the first at the time of the event in question, extending the vision to include it, for the same Ki cost.
 - **Walls Remember** (Lesser, 3 pts): touch a wall, floor or doorframe to read the place itself: questions can be about anything that happened in that room.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Last Hand's Trail** (Lesser, 3 pts): after a reading, spend 1 Ki: you know the rough direction of the object's last handler for the rest of the Scene.
 - **Weapon's Memory** (Lesser, 3 pts): when a weapon in Melee range misses you or you Grab it, spend 1 Ki to read its habits: your defense against that weapon is at Advantage for the rest of the Scene.
 - **Imprint** (Lesser, 3 pts): leave a memory in an object on purpose - a message, a face, a warning. The next person to touch it sees it as a flash, Gift or not.
@@ -3133,6 +3160,11 @@ What crosses the gap is chosen at creation, and described however you like. The 
 - **Held Breath** (Greater, 6 pts): spend 1 Ki to loose it as a **Fast action** without giving up the rest of your Normal action.
 - **Charged Shot** (Lesser, 3 pts): loose the shot as a Slow action instead of a Normal one to roll 2 extra dice; you are Off Balance until the start of your next turn.
 - **Pinning Fire** (Lesser, 3 pts): instead of rolling damage, spend 1 Ki and make the to-hit roll as usual; on a hit the target is Distracted and at Disadvantage on attacks until the end of their next turn.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Curving Shot** (Lesser, 3 pts): the shot bends around cover and corners: you can target anyone within Far range whose position you know, even without a clear line to them. Can't be taken with **Line of Sight Only**.
 - **Delayed Fuse** (Greater, 6 pts): on a hit, you may hold the dice instead of resolving them; detonate them as a Fast action any time later in the Scene, resolving against the target and everyone in Melee range of them.
 - **Everything Into It** (Greater, 6 pts): once per Scene, spend all your remaining Ki (at least 3) to add that many dice to one shot; afterward you are Exhausted until the end of the Scene.
@@ -3270,17 +3302,17 @@ Your body is not fixed in form. Your skin, bone, muscle, and voice ripple and fl
 <div class="gift-opt gift-opt--adder" markdown="1">
 
 - **Instant Revert** (Lesser, 3 pts): once per Scene, revert to your true form as a Fast action instead of a Slow one, with no Gift Check.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Partial Aspect** (Lesser, 3 pts): as a Fast action with no Gift Check, change a single feature without a full disguise: gills to breathe water, eyes that see in darkness, grip pads to climb sheer surfaces at your Movement Rate.
 - **Quick Change** (Lesser, 3 pts): once per Scene, if you break line of sight with everyone watching for even a moment, transform as a Fast action with no Gift Check.
 - **Shed Skin** (Lesser, 3 pts): when Grabbed, spend 1 Ki to slough your outer layer and slip free, leaving a limp husk in their hands; you are no longer Grabbed.
 - **Boneless** (Lesser, 3 pts): your body folds like cloth: squeeze through any gap your head fits through at half your Movement Rate, in any form.
 - **Weaponized Flesh** (Greater, 6 pts): as a Fast action, grow blades, spikes or claws; while they last your unarmed attacks roll your Level plus half your Ferocity against Soak. The weapons are plainly inhuman and end any disguise.
 - **Borrowed Motion** (Greater, 6 pts): when you mimic a specific animal (Level 3+), you gain its way of moving - swimming, climbing, burrowing, or flight at no more than your normal Movement Rate. Requires Level 3.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **Full Spectrum Mimicry** (Lesser, 3 pts): mimicry (Level 2+) extends to scent and body heat too, fooling animal senses and thermal imaging, not just sight and sound.
 - **Living Disguise** (Greater, 6 pts): while mimicking a specific person, you also gain a working instinctive sense of how they'd act or react, enough to improvise their mannerisms convincingly under pressure.
 
@@ -3361,6 +3393,11 @@ The wall you pick also picks your to-hit target, because there are three Defense
 <div class="gift-opt gift-opt--adder" markdown="1">
 
 - **Extended Range** (Lesser, 3 pts): +1 Ki per use. The Move reaches one Range Band further than its current Level would normally allow.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Piercing Edge** (Lesser, 3 pts): the Move ignores a flat 2 points of the target's chosen wall before resolving.
 - **Area of Effect** (Greater, 6 pts): +1 Ki per use. The Move affects everyone within its range/area rather than a single target - exact shape and extent defined when the Move is built, GM-approved.
 - **Kiai** (Lesser, 3 pts): shout the Move's name as you use it for Advantage on its to-hit roll; everyone within Near range hears exactly where you are.
@@ -3451,6 +3488,11 @@ Humans tend to exist on a specific scale. For you - that scale is just a recomme
 
 - **Slow Growth**: activating this Gift is always a Slow action, at every Level.
 - **Fixed Direction**: chosen once at creation, you can only ever grow or only ever shrink, never both.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Unscaled Gear**: your clothing and equipment never resize with you. Growing bursts your clothes; shrinking leaves you swimming in them, at Disadvantage on any roll requiring properly fitted gear until you adjust.
 - **Scale Penalty**: while enlarged, attacks against you have Advantage and nothing smaller than a building hides you; while shrunk, your Physical attacks roll half their dice, rounded down.
 - **Stuck Size**: returning to normal size takes a Slow action and a Gift Check; on a failure you stay changed until the end of the Scene.
@@ -3508,6 +3550,11 @@ You can produce force far beyond what your muscles should be able to produce. Yo
 - **Seismic Slam** (Lesser, 3 pts): spend 1 Ki to slam the ground, a shockwave dealing Potence dice vs. Soak to everyone at Close range along it.
 - **Unstoppable Force** (Greater, 6 pts): spend 1 Ki when you land a hit. If enough dice connect to drop the target past 0 Health Levels in one blow, let it carry all the way through instead of stopping them at exactly 0.
 - **Air Pressure Punch** (Lesser, 3 pts): spend 1 Ki to strike the air itself: an unarmed Physical attack out to Near range, which can take the Level 3 boosted die.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Anything's a Weapon** (Lesser, 3 pts): swing or throw anything within your Carrying Capacity - a lamppost, a car door - as a weapon, thrown out to Near range; it breaks on the hit.
 - **Iron Frame** (Greater, 6 pts): spend 1 Ki when a Physical attack hits you to add your current Potence bonus to your Soak against that attack.
 - **Stored Impact** (Greater, 6 pts): every Health Level you lose to a Physical attack this Scene is banked; your next boosted attack adds one die per banked Level (up to your Gift Level) and empties the bank.
@@ -3601,6 +3648,11 @@ What you come apart into - a cloud of insects, a flock of bats, a swirl of micro
 - **Scattered Mind**: while spread (Level 3+) you are Distracted.
 - **Hungry Swarm**: after a Scene swarmed, your swarm must feed - a Slow action with something to feed on - before you break apart again; until then every use costs 1 extra Ki.
 - **Repulsive**: anyone who sees you swarm recoils: social rolls against them are at Disadvantage for the rest of the Scene.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **Fire Bane**: fire (or one other element fixed at creation) always counts as an area attack against you while swarmed, even from a single-target source, and deals double dice.
 
 </div>
@@ -3659,6 +3711,11 @@ Machines speak their own language, and you are fluent in it. Electronics respond
 - **Sleeper Command** (Lesser, 3 pts): leave one standing order in a connected device - 'when that door opens, cut the lights' - that runs on its own later in the Scene.
 - **Skim** (Lesser, 3 pts): as a Fast action, pull everything a connected device holds into your head; finding anything specific in it takes the usual Air + Difficulty.
 - **Blackout Pulse** (Greater, 6 pts): spend 2 Ki: every powered device within Close range shuts down until someone restarts it (a Slow action for anyone).
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Into the Flesh** (Greater, 6 pts): your Gift reaches implants, cybernetic limbs and drones: spend 1 Ki and roll Air vs. the owner's Mental Defense; on a success one implant or drone stops working until the end of their next turn.
 
 </div>
@@ -3725,6 +3782,11 @@ Other people’s minds are an open book to you. You can hear thoughts they haven
 
 - **Emotional Broadcast** (Lesser, 3 pts): once per Scene, project a simple emotion (fear, calm, doubt) into a target's mind as a Mental attack, even before Level 4's two-way link exists.
 - **Group Mind** (Lesser, 3 pts): once a two-way link is established with someone (Level 4+), bridge one additional willing party into the same shared link.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Shared Senses** (Lesser, 3 pts): through a two-way link (Level 4+), see and hear what the other person sees and hears. Requires Level 4.
 - **Quiet Mind** (Lesser, 3 pts): other readers and mental attackers roll at Disadvantage to get into your head, and you always know when someone tries.
 - **Crowd Read** (Lesser, 3 pts): read the mood of a whole crowd with one roll, and learn which person in it feels something different from the rest.
@@ -3732,11 +3794,6 @@ Other people’s minds are an open book to you. You can hear thoughts they haven
 - **Empathic Anchor** (Greater, 6 pts): once per Scene per ally, spend 1 Ki to restore 1 Poise or 1 Sanity to someone you are linked to, or end their Frightened or Flustered.
 - **Thought Before Deed** (Greater, 6 pts): spend 1 Ki: against one target whose surface thoughts you have read this Scene, you have Advantage on defense rolls until the end of the round.
 - **Talking Down** (Lesser, 3 pts): through a two-way link (Level 4+), with dedicated time each Week, heal away a Mental scar, on yourself or someone you're linked to, in **Weeks equal to how far below 0 their Sanity went**. Requires Level 4.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **Memory Lockpick** (Greater, 6 pts): spend an extra 1 Ki on a forced read (Level 3+) to target one specific memory or fact instead of a general surface impression, yielding a precise answer instead of a vague sensation.
 
 </div>
@@ -3809,11 +3866,6 @@ The distance between spaces doesn’t matter to you. You simply stop being at po
 - **Blink Strike** (Lesser, 3 pts): a Melee attack made right after a blink in the same turn has Advantage on its to-hit roll.
 - **Return to Sender** (Greater, 6 pts): at Level 4+, when a ranged attack targets you or an ally within Near range, spend 1 Ki to catch it in a pinhole portal: it resolves instead against another target within Near range of you, using the attacker's roll. Requires Level 4.
 - **Through the Fold** (Greater, 6 pts): spend 1 Ki to strike through a hand-sized rift: one Melee weapon attack reaches any target you can see, as if they stood next to you.
-
-</div>
-
-<div class="gift-opt gift-opt--adder" markdown="1">
-
 - **Extra Passenger** (Greater, 6 pts): bring up to three touched people along instead of just one, at Level 4+.
 
 </div>
@@ -3824,6 +3876,11 @@ The distance between spaces doesn’t matter to you. You simply stop being at po
 
 - **Echo Behind**: a visible or audible trace always marks both where you left and where you arrived. There's no silent option.
 - **Recoil**: after teleporting, you're at Disadvantage on all rolls for the next Minute.
+
+</div>
+
+<div class="gift-opt gift-opt--limiter" markdown="1">
+
 - **One-Way Portal Only**: Level 4's portal never allows two-way travel. It opens once for you to step through, then closes immediately.
 - **Rough Arrival**: every blink triggers a Gift Check; on a failure you arrive Off Balance and lose 1 Health Level.
 - **Cooldown**: no more than one blink per round, and never in two rounds in a row.
@@ -3880,6 +3937,7 @@ Just outside ordinary space is a place that belongs to you and you alone: a spac
 - **It's an actual place.** It's carved out of the Fray and sealed: nothing from the Fray gets in, and nothing inside wanders out, though an anomaly may be able to breach it. Inside, everything works normally. There's air, light is whatever you furnish it with (the fold and the closet are dark), time passes as it does outside, and every rule works the way it does anywhere.
 - **It's reached from ordinary space only.** No fold or door opens from inside a Threadspace, yours or anyone's.
 - **The fold** (Levels 1-2) opens anywhere within arm's reach - beside you, behind your back, under the table - and nobody sees it unless they're watching your hands.
+
 - **The door** (Level 3+) is a person-sized opening standing in the air within arm's reach, and anyone who sees it knows it's unnatural. Only you can open it. While it stands open, anyone can step through, and everything crosses - sight, sound, bullets, Gifts. It's a doorway. **Every time you open it, make a Gift Check:** success costs nothing, failure costs 1 Ki, and the door opens either way.
 - **You come out where you went in.** From inside, the way out is the door or fold you came in by. A door you open later, from outside, opens where you are then.
 - **Your time inside is limited,** by Level. When it's up, the Threadspace puts you out where you came in, along with everyone with you.
@@ -3911,11 +3969,6 @@ Just outside ordinary space is a place that belongs to you and you alone: a spac
 - **Visible Seam**: opening the fold or door always tears a glowing seam in the air that anyone within Near sees. You can never stash or retrieve covertly, and anyone who saw it knows exactly where you hide things.
 - **Spills on Collapse**: whenever you're knocked unconscious or drop to 0 Ki, the fold bursts open and everything stored at the Level 1-2 scale falls out at your feet.
 - **Chosen Threshold**: at creation, choose a kind of surface (a shadow, a mirror, a doorframe, running water). You can only open the fold or door on or through that surface; none within reach, no access.
-
-</div>
-
-<div class="gift-opt gift-opt--limiter" markdown="1">
-
 - **Guided Guests**: guests (Level 4+) can never navigate the Threadspace unassisted. They must be led by you at all times or risk getting lost.
 - **Fragile Weave**: if the Threadspace is ever breached by an anomaly (GM's call, rare), everything currently stored inside is at risk of being lost or expelled.
 
@@ -3993,11 +4046,6 @@ Chosen once, at creation: how you perform the ritual that triggers this Gift, tr
 - **Rebound**: if the Moira + Difficulty roll fails, the working backlashes through you: lose 1 Health Level as well as the Ki.
 - **Understood Forms Only**: you can only make something you've personally studied or taken apart an example of. No improvising a mechanism or tool you've never handled.
 - **Unstable Work**: everything you transmute slumps back to its original form at the end of the Scene. Cannot be taken with Irreversible Exchange. Can't be taken with **Irreversible Exchange**.
-
-</div>
-
-<div class="gift-opt gift-opt--limiter" markdown="1">
-
 - **Fixed Ritual Component**: your chosen ritual flavor requires a specific physical condition (a clear space to draw a circle, the ability to speak a chant, genuine silence to focus). The Gift simply fails if that condition is denied.
 
 </div>
@@ -4124,6 +4172,11 @@ Poison, disease, the passing of time… Your body refuses to succumb to these th
 - **Cleansing Touch** (Lesser, 3 pts): spend 1 Ki to purge a poison or disease from a touched ally instead of only yourself.
 - **Preemptive Ward** (Lesser, 3 pts): once per Day, grant yourself Advantage against a specific known poison, disease, or aging effect before you're ever exposed to it.
 - **Halted Decay** (Greater, 6 pts): once per year of in-game time, subtly reverse a few years of accumulated aging, on top of the Level 4+ stopped-aging benefit.
+
+</div>
+
+<div class="gift-opt gift-opt--adder" markdown="1">
+
 - **Venom Keeper** (Lesser, 3 pts): requires Level 3. When you purge a poison, you can hold it in your blood instead. Your next weapon or unarmed hit that deals a Health Level before the Scene ends leaves that target Envenomed. Requires Level 3.
 - **Poison Eater** (Lesser, 3 pts): once per Scene, when you resist or purge a poison or disease, recover 1 Ki.
 - **Plague Sense** (Lesser, 3 pts): you sense poison and disease within Close: a tainted cup, a sick crowd, a coated blade. No roll; you know it's there, not what it is.

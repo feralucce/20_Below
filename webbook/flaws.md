@@ -164,6 +164,14 @@ Anxiety that doesn’t need a reason and doesn’t switch off.
 
 </div>
 
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch09-antagonist.png" alt="A man walks through the amber pool of an old streetlight in a dark alley, a shadowy figure following close behind him.">
+
+<p class="caption">Antagonist</p>
+
+</figure>
+
 <div class="flaw" markdown="1">
 
 <p class="flaw-name" markdown="span">Berserk</p>
@@ -412,25 +420,21 @@ The body works against you.
 
 </div>
 
-<div class="flaw-level flaw-level--3" markdown="1">
-
-<span class="flaw-n">3</span>Frail - the body struggles under real exertion or stress; a condition flares up under pressure; recovery from harm is markedly slow.
-
 </div>
 
-<div class="flaw-level flaw-level--4" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="flaw-n">4</span>Seriously compromised - sustained exertion risks real harm; even routine physical demands can trigger a flare-up or setback; wounds that would be minor for others become serious.
+<img src="/docs/assets/art/ch09-item-of-power.png" alt="A young man in a dim hallway pulls on a battered army coat, silver light running along its seams.">
 
-</div>
+**3** Frail - the body struggles under real exertion or stress; a condition flares up under pressure; recovery from harm is markedly slow.
 
-<div class="flaw-level flaw-level--5" markdown="1">
+**4** Seriously compromised - sustained exertion risks real harm; even routine physical demands can trigger a flare-up or setback; wounds that would be minor for others become serious.
 
-<span class="flaw-n">5</span>The body is failing - barely able to sustain ordinary physical demands without real risk; any injury is dangerous and slow to heal; a single hard fight could be life-threatening regardless of what actually connects.
+**5** The body is failing - barely able to sustain ordinary physical demands without real risk; any injury is dangerous and slow to heal; a single hard fight could be life-threatening regardless of what actually connects.
 
-</div>
+<p class="caption">Item of Power</p>
 
-</div>
+</figure>
 
 <div class="flaw" markdown="1">
 
@@ -554,19 +558,19 @@ One of your senses is dulled, or gone.
 
 </div>
 
-<div class="flaw-level flaw-level--4" markdown="1">
-
-<span class="flaw-n">4</span>Total loss of a primary sense - fully blind or fully deaf, relying entirely on other senses and/or tools/training to compensate.
-
 </div>
 
-<div class="flaw-level flaw-level--5" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="flaw-n">5</span>Total loss of multiple primary senses - both blind and deaf, or similarly extreme. Complete reliance on remaining senses and outside support.
+<img src="/docs/assets/art/ch09-notoriety.png" alt="Five women stand facing forward in a police lineup in front of a height chart">
 
-</div>
+**4** Total loss of a primary sense - fully blind or fully deaf, relying entirely on other senses and/or tools/training to compensate.
 
-</div>
+**5** Total loss of multiple primary senses - both blind and deaf, or similarly extreme. Complete reliance on remaining senses and outside support.
+
+<p class="caption">Notoriety</p>
+
+</figure>
 
 <div class="flaw" markdown="1">
 
@@ -778,19 +782,19 @@ How widely, and how badly, you’re known.
 
 </div>
 
-<div class="flaw-level flaw-level--4" markdown="1">
-
-<span class="flaw-n">4</span>Widely infamous - recognized and reviled by strangers regularly.
-
 </div>
 
-<div class="flaw-level flaw-level--5" markdown="1">
+<figure class="figure" markdown="1">
 
-<span class="flaw-n">5</span>A notorious name nationwide or worldwide, actively shunned or targeted on reputation alone.
+<img src="/docs/assets/art/ch09-overconfident.png" alt="A young woman walks unhurried down a night alley, hands in her pockets, while three men wait under a lit doorway behind her">
 
-</div>
+**4** Widely infamous - recognized and reviled by strangers regularly.
 
-</div>
+**5** A notorious name nationwide or worldwide, actively shunned or targeted on reputation alone.
+
+<p class="caption">Overconfident</p>
+
+</figure>
 
 <div class="flaw" markdown="1">
 
@@ -881,6 +885,14 @@ What I have in mind is the kind this setting invented: visibly not human, known 
 </div>
 
 </div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch09-pariah.png" alt="A woman with patches of scales on her jaw, shoulders and back lifts weights, ignoring the gym-goers staring at her">
+
+<p class="caption">Pariah</p>
+
+</figure>
 
 <div class="flaw" markdown="1">
 
@@ -1028,39 +1040,27 @@ It happened once, in front of people who mattered, and some part of you never qu
 
 One specific humiliation took your footing in a room, and you never got it back.
 
+</div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch09-soft-hearted.png" alt="A young woman kneels in the rain hugging a soaked stray cat wrapped in a rag while people walk past">
+
 One specific, defining humiliation left a real mark - not on the body, on the nerve. It reads a lot like a Social scar, but a scar heals and this doesn’t. Take it at creation like any other Flaw.
 
-<div class="flaw-level flaw-level--1" markdown="1">
+**1** A specific type of social situation (public speaking, a rivalry, one particular person) triggers a flicker of doubt - costs a beat, nothing more.
 
-<span class="flaw-n">1</span>A specific type of social situation (public speaking, a rivalry, one particular person) triggers a flicker of doubt - costs a beat, nothing more.
+**2** Real hesitation in that situation - a genuine, recoverable setback if pushed through anyway.
 
-</div>
+**3** Active avoidance of that situation where possible; forced into it, performs at a real disadvantage.
 
-<div class="flaw-level flaw-level--2" markdown="1">
+**4** The doubt bleeds into adjacent situations, not just the original trigger - a broader loss of confidence.
 
-<span class="flaw-n">2</span>Real hesitation in that situation - a genuine, recoverable setback if pushed through anyway.
+**5** A pervasive, crippling lack of social self-assurance - even routine interactions carry real hesitation, not just the original trigger.
 
-</div>
+<p class="caption">Soft-Hearted</p>
 
-<div class="flaw-level flaw-level--3" markdown="1">
-
-<span class="flaw-n">3</span>Active avoidance of that situation where possible; forced into it, performs at a real disadvantage.
-
-</div>
-
-<div class="flaw-level flaw-level--4" markdown="1">
-
-<span class="flaw-n">4</span>The doubt bleeds into adjacent situations, not just the original trigger - a broader loss of confidence.
-
-</div>
-
-<div class="flaw-level flaw-level--5" markdown="1">
-
-<span class="flaw-n">5</span>A pervasive, crippling lack of social self-assurance - even routine interactions carry real hesitation, not just the original trigger.
-
-</div>
-
-</div>
+</figure>
 
 <div class="flaw" markdown="1">
 
@@ -1193,3 +1193,11 @@ A stutter, an accent, something that gets between you and being understood.
 </div>
 
 </div>
+
+<figure class="figure" markdown="1">
+
+<img src="/docs/assets/art/ch09-berserk.png" alt="A furious woman leaps out of a red-lit darkness, fists clenched, at a man seen from behind">
+
+<p class="caption">Berserk</p>
+
+</figure>

@@ -101,7 +101,9 @@ You have turned a walk to the shop into a race. Against yourself. And won, and f
 
 <p class="block-title" markdown="span">Daredevil</p>
 
-There is a video of you. Several people have asked you to take it down. You have watched it more times than any of them. *Trigger:* Take a Fate Token when you take the option with the drop, the speed or the odds, and the safe one was sitting right there.
+There is a video of you. Several people have asked you to take it down.
+
+You have watched it more times than any of them. *Trigger:* Take a Fate Token when you take the option with the drop, the speed or the odds, and the safe one was sitting right there.
 
 </div>
 
@@ -173,7 +175,9 @@ When it goes quiet and everybody looks at each other, they end up looking at you
 
 <p class="block-title" markdown="span">Loner</p>
 
-You have moved a sofa up a flight of stairs by yourself. It took four hours. Three people would have come if you had called, and you did not call. *Trigger:* Take a Fate Token when you turn down help or peel off from the group, and doing it together would obviously have worked better.
+You have moved a sofa up a flight of stairs by yourself. It took four hours. Three people would have come if you had called, and you did not call.
+
+*Trigger:* Take a Fate Token when you turn down help or peel off from the group, and doing it together would obviously have worked better.
 
 </div>
 
@@ -690,3 +694,9 @@ Everything that doesn’t have a number attached goes here. What they look like.
 Then hand the sheet to your GM and let them look it over.
 
 That’s a character. Go play them.
+
+<div class="wide" markdown="1">
+
+![A lone figure in a long coat stands at a misty crossroads in the French Quarter at night, ringed by five street lanterns burning amber, silver-blue, orange, teal and violet, five coloured shadows fanning out across the wet cobbles.](/docs/assets/art/ch03-five-lanterns.png)
+
+</div>

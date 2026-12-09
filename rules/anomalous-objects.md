@@ -188,8 +188,8 @@ closely, and then it reads as writing. Nobody has translated any of it.
 **The GM fixes its shape when the character is given it, and the shape
 never changes after.** Sword, axe, spear, hammer, maul, whip, bow, knife.
 Use the [weapon table](weapons.md#basic-weapons) entry for whatever shape
-it took: that is what it weighs, what it reaches, and what Skill swings
-it.
+it took: that is its Damage, its range, and its Category - which
+weapon Skill you need to fight with it.
 
 When you land an attack, spend a point of Ki per die and the damage that
 die does is unsoakable. It is per attack, every attack, and it throttles

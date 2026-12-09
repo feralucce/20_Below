@@ -28,13 +28,13 @@ What's that? You don't know what a TTRPG is? Well, allow me the pleasure of expl
 
 Simple explanation: a tabletop roleplaying game is like a game of make-believe. You remember running around as a kid - roaming the neighborhood with your friends. The stick you found in the woods was your sword, your wizard's staff or laser rifle. Remember those epic arguments?
 
+A TTRPG is exactly like that, except when Kevin says, "I got you!", there are rules in place so he can say, "I got you... honest."
+
 > **Kevin:** I got you!  
 > **Mia:** No. You didn't!  
 > **Kevin:** Yes, I did!  
 > **Mia:** Nope. You missed!  
 > **Kevin:** You always cheat! I quit!
-
-A TTRPG is exactly like that, except when Kevin says, "I got you!", there are rules in place so he can say, "I got you... honest."
 
 Complex explanation: at the core, any tabletop roleplaying game is an exercise in collaborative storytelling. The game master crafts a world, creates the characters you interact with and sets events in motion. The players decide how their characters react in every situation. It is a mutual dance of give and take that guides a shared universe and story. When anything is in doubt - a physical stunt, a mystic effect, deception or a fight - fate settles it.
 
@@ -43,7 +43,9 @@ In this case, fate is a pair of ten-sided dice. I know, it's an underwhelming fa
 ## Why You Roll What You Roll
 That's how you roll, but what do you roll and why?
 
-Earth, Air, Fire, Water, Moira - the building blocks of the universe. These are the raw metaphysical materials that everything is made from - people, animals, the cosmos. All of it. This is the stuff running under the hood, governing everything that happens. Your Skills are what happens when you take one of these broad forces of the universe and hone it to a razor's edge. The Elements are your potential. Your Skills are what you are actually good at.
+Earth, Air, Fire, Water, Moira - the building blocks of the universe. These are the raw metaphysical materials that everything is made from - people, animals, the cosmos. All of it. This is the stuff running under the hood, governing everything that happens.
+
+Your Skills are what happens when you take one of these broad forces of the universe and hone it to a razor's edge. The Elements are your potential. Your Skills are what you are actually good at.
 
 Then there are Gifts. Gifts are the extraordinary abilities that the average person just doesn't possess. Some call it magic, a knack, psionics, a blessing, mutations - whatever the flavor of your story calls for. The names change, but the structure never does. A Gift is a specific supernatural ability that is yours and yours alone. No two players will build their characters the same way.
 
@@ -107,16 +109,24 @@ Remember: 20 Below asks players to lean into their character's worst moments. Th
 
 ## A Word From the Designer
 
-The opening paragraph - hell, the opening *sentence* - of every book is the hardest one to write. The opening sentence of my first novel took a decade. The suggestion for this section of the book was "give them one evocative paragraph, set the tone, don't hit them with mechanics yet." I gotta tell you - the moment someone tells you to be evocative, you lose the ability to be eloquent. So, instead, you get the inane ramblings about my obsession and passion project.
+The opening paragraph - hell, the opening *sentence* - of every book is the hardest one to write. The opening sentence of my first novel took a decade. The suggestion for this section of the book was "give them one evocative paragraph, set the tone, don't hit them with mechanics yet."
 
-20 Below exists because I always wanted to do more with the games I loved. Either they had a system that was inextricably linked to the setting, or they were so generic that they felt like we were playing with Spooderman and Bortman. Don't get me wrong, there are 
+I gotta tell you - the moment someone tells you to be evocative, you lose the ability to be eloquent. So, instead, you get the inane ramblings about my obsession and passion project.
 
-a couple "generic" RPG systems that are fantastic, but they are super crunchy and math heavy. I wanted an engine that I could aim at any setting and it would just work.
+20 Below exists because I always wanted to do more with the games I loved. Either they had a system that was inextricably linked to the setting, or they were so generic that they felt like we were playing with Spooderman and Bortman. Don't get me wrong, there are a couple "generic" RPG systems that are fantastic, but they are super crunchy and math heavy. I wanted an engine that I could aim at any setting and it would just work.
 
-That is why 20 Below is heavily inspired by anime. Anime has a depth and breadth of genres and settings that defies simple explanation, but is defined by broad tropes that can be seen in most of them. I wanted 20 Below to function a lot like that.
+That is why 20 Below is heavily inspired by anime.
+
+Anime has a depth and breadth of genres and settings that defies simple explanation, but is defined by broad tropes that can be seen in most of them. I wanted 20 Below to function a lot like that.
 
 This all started out with a lot of big ideas. Most of them ended up filed down, polished, and refined into what you see here. Everything good about the system comes from someone telling me something was wrong or it didn't work. And they were right. Stats got shuffled. Descriptors got overhauled fifteen times over. A status effect for characters pushed past their limit got cut. All of this made the game better.
 
 All of that has been a hopelessly complex tangle and journey.
 
 One part, however, was never complicated: it's free because I want everyone to play.
+
+<div class="wide" markdown="1">
+
+![A woman with a heavy backpack stands on a rain-wet rooftop at sunset, a tabby cat beside her, looking out over a vast city and its river while a shooting star crosses the sky.](/docs/assets/art/ch01-destiny-awaits.png)
+
+</div>
